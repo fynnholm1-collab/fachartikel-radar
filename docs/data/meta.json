@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-29T03:56+00:00",
+ "stand": "2026-11-30T04:08+00:00",
  "abruf_ab": "2023-01-01",
  "datenstand": 5,
  "neuabrufe": [
@@ -8,24 +8,23 @@
  ],
  "rezensionen_nach_grund": {
   "Titel mit Autor": 20,
-  "keine": 221,
+  "keine": 222,
   "kurz ohne Abstract": 205,
   "Buch im Katalog": 3,
   "Titelmuster": 13
  },
  "posteingang_monate": 6,
- "artikel": 462,
+ "artikel": 463,
  "backlog": 3326,
  "neu_heute": 1,
  "verworfen": {
   "kein Open Access (kein Uni-Zugang)": 87,
   "kein Artikel (Editorial, Inhaltsverzeichnis o. Ä.)": 20,
-  "Filter 'japan' nicht erfüllt": 193,
-  "Filter 'japan_und_geschichte_oder_thema' nicht erfüllt": 53,
+  "Filter 'japan' nicht erfüllt": 191,
+  "Filter 'japan_und_geschichte_oder_thema' nicht erfüllt": 51,
   "vor der Edo-Zeit ohne zusätzliches Thema": 1,
   "Sprache kk": 1,
-  "Sprache cy": 1,
-  "Sprache tr": 1
+  "Sprache cy": 1
  },
  "reihenfolge": [
   "Monumenta Nipponica",
@@ -88,7 +87,7 @@
   "Weitere Geschichte"
  ],
  "journals": {
-  "Japan Review": "7 über CiNii, davon 7 mit J-STAGE-Link, 0 ohne (J-STAGE kennt 23)",
+  "Japan Review": "0 über CiNii, davon 0 mit J-STAGE-Link, 0 ohne (J-STAGE kennt 23)",
   "The Asia-Pacific Journal: Japan Focus": "0 über Crossref",
   "Monumenta Nipponica": "22 über Crossref (OpenAlex leer)",
   "Journal of Japanese Studies": "0 über OpenAlex",
@@ -99,12 +98,12 @@
   "Journal of Asian Studies": "54 über OpenAlex",
   "Review of Japanese Culture and Society": "0 über OpenAlex",
   "Asiatische Studien": "0 über OpenAlex",
-  "American Historical Review": "2 über OpenAlex",
+  "American Historical Review": "0 über OpenAlex",
   "Environmental History": "23 über OpenAlex",
   "Environment and History": "21 über OpenAlex",
   "Journal of Global History": "7 über OpenAlex",
   "Journal of World History": "0 über OpenAlex",
-  "History and Theory": "11 über OpenAlex",
+  "History and Theory": "12 über OpenAlex",
   "Past & Present": "7 über OpenAlex",
   "Rethinking History": "12 über OpenAlex",
   "Journal of Digital History": "0 über OpenAlex",
@@ -115,7 +114,7 @@
   "Journal of the Philosophy of History": "6 über OpenAlex",
   "Public History Weekly": "0 über OpenAlex",
   "Arts and Humanities in Higher Education": "4 über OpenAlex",
-  "Global Environment": "3 über OpenAlex",
+  "Global Environment": "1 über OpenAlex",
   "Journal for the History of Environment and Society": "0 über OpenAlex",
   "Environmental Humanities": "16 über OpenAlex",
   "Society & Animals": "14 über OpenAlex",
@@ -124,7 +123,7 @@
   "Digital Scholarship in the Humanities": "24 über OpenAlex",
   "Itinerario": "6 über OpenAlex",
   "Journal of the Economic and Social History of the Orient": "6 über OpenAlex",
-  "Diplomatic History": "27 über OpenAlex",
+  "Diplomatic History": "25 über OpenAlex",
   "Journal of Contemporary History": "4 über OpenAlex",
   "Journal of Asian History": "0 über OpenAlex",
   "Late Imperial China": "0 über OpenAlex",
@@ -139,7 +138,7 @@
   "Themensuche \"animal history\"": "0 über OpenAlex",
   "Themensuche \"more-than-human\"": "12 über OpenAlex",
   "Themensuche multispecies": "11 über OpenAlex",
-  "Themensuche \"teaching history\" university": "14 über OpenAlex",
+  "Themensuche \"teaching history\" university": "13 über OpenAlex",
   "Themensuche \"history education\" \"higher education\"": "8 über OpenAlex"
  },
  "katalog": {
