@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-06T11:42+00:00",
+ "stand": "2026-12-07T13:14+00:00",
  "abruf_ab": "2023-01-01",
  "datenstand": 5,
  "neuabrufe": [
@@ -8,22 +8,23 @@
  ],
  "rezensionen_nach_grund": {
   "Titel mit Autor": 20,
-  "keine": 219,
+  "keine": 220,
   "kurz ohne Abstract": 205,
   "Buch im Katalog": 3,
   "Titelmuster": 4
  },
  "posteingang_monate": 6,
- "artikel": 451,
+ "artikel": 452,
  "backlog": 3335,
- "neu_heute": 0,
+ "neu_heute": 1,
  "verworfen": {
-  "Filter 'japan' nicht erfüllt": 204,
+  "Filter 'japan' nicht erfüllt": 202,
   "kein Open Access (kein Uni-Zugang)": 73,
   "kein Artikel (Editorial, Inhaltsverzeichnis o. Ä.)": 14,
   "Filter 'japan_und_geschichte_oder_thema' nicht erfüllt": 59,
   "vor der Edo-Zeit ohne zusätzliches Thema": 1,
   "Sprache es": 1,
+  "Sprache fr": 1,
   "Sprache sv": 1,
   "Sprache pt": 3,
   "Sprache cy": 1
@@ -122,7 +123,7 @@
   "Society & Animals": "14 über OpenAlex",
   "Humanimalia": "0 über OpenAlex",
   "Digital Humanities Quarterly": "2 über OpenAlex",
-  "Digital Scholarship in the Humanities": "29 über OpenAlex",
+  "Digital Scholarship in the Humanities": "27 über OpenAlex",
   "Itinerario": "11 über OpenAlex",
   "Journal of the Economic and Social History of the Orient": "6 über OpenAlex",
   "Diplomatic History": "25 über OpenAlex",
@@ -138,10 +139,10 @@
   "East Asian Science, Technology and Society": "4 über OpenAlex",
   "Journal of Korean Studies": "0 über OpenAlex",
   "Themensuche \"animal history\"": "1 über OpenAlex",
-  "Themensuche \"more-than-human\"": "17 über OpenAlex",
+  "Themensuche \"more-than-human\"": "16 über OpenAlex",
   "Themensuche multispecies": "11 über OpenAlex",
-  "Themensuche \"teaching history\" university": "20 über OpenAlex",
-  "Themensuche \"history education\" \"higher education\"": "9 über OpenAlex"
+  "Themensuche \"teaching history\" university": "22 über OpenAlex",
+  "Themensuche \"history education\" \"higher education\"": "10 über OpenAlex"
  },
  "katalog": {
   "sru_url": "https://sru.k10plus.de/opac-de-627",
