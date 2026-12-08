@@ -790,6 +790,40 @@
   }
  },
  {
+  "id": "10.1080/13642529.2026.2774657",
+  "doi": "10.1080/13642529.2026.2774657",
+  "title": "How has Creative Assembly approached the concept of authenticity in historical game design?",
+  "authors": [
+   "Luke Holmes"
+  ],
+  "abstract": "",
+  "url": "https://doi.org/10.1080/13642529.2026.2774657",
+  "oa_url": "https://doi.org/10.1080/13642529.2026.2774657",
+  "oa": true,
+  "published": "2026-12-07",
+  "added": "2026-12-08",
+  "journal": "Rethinking History",
+  "bereich": "fach",
+  "prioritaet": "hoch",
+  "thema": "Theorie und Lehre",
+  "hinweis": "",
+  "seiten": 5,
+  "sprache": "en",
+  "rez_grund": "",
+  "rezension": false,
+  "buch": "",
+  "buchtitel": "",
+  "kategorie": "Theorie und Lehre",
+  "band": "",
+  "heft": "",
+  "seite": "1",
+  "hervorheben": false,
+  "themen": [],
+  "treffer": [],
+  "quelle": "openalex",
+  "katalog_buch": false
+ },
+ {
   "id": "10.1080/09555803.2026.2770201",
   "doi": "10.1080/09555803.2026.2770201",
   "title": "Gendering the nation: bodies and affects in Hula Girls",
@@ -17021,41 +17055,6 @@
   "seite": "",
   "hervorheben": false,
   "themen": [],
-  "treffer": [],
-  "quelle": "openalex"
- },
- {
-  "id": "10.1080/13642529.2026.2684321",
-  "doi": "10.1080/13642529.2026.2684321",
-  "title": "Making history enjoyable: rules and resonance in the Romance of the Three Kingdoms video game series",
-  "authors": [
-   "Jaehyuk Lee"
-  ],
-  "abstract": "This article examines how the Romance of the Three Kingdoms (RTK) video game series transforms history into a source of gameplay enjoyment. Moving beyond debates over historical accuracy and authenticity, it asks how history functions for video games rather than how video games serve history. The article analyzes RTK through two interconnected dimensions: the rule-based reconfiguration of historical materials and resonance between the game and players, understood as a twofold mechanism for generating enjoyment. The article argues that RTK reorganizes historiographical records, literary narratives, and modern media representations into a calculable game system structured through quantified character attributes, turn-based temporality, restricted historical agency, and conquest-oriented goals. Through these rule structures, historical complexity is translated into a framework that enables prediction, planning, and strategic decision-making. The gameplay experience is further recontextualized through resonance, as players relate emergent in-game narratives to their prior knowledge of the Three Kingdoms. By foregrounding the interplay between systemic abstraction, which constructs a generalized rule-based framework, and resonance, which reconfigures gameplay through individualized meaning-making, this article argues that historical video games do not simply represent the past but generate historically grounded enjoyment through the interaction among rules, players, and …",
-  "url": "https://doi.org/10.1080/13642529.2026.2684321",
-  "oa_url": "",
-  "oa": false,
-  "published": "2026-06-07",
-  "added": "2026-10-31",
-  "journal": "Rethinking History",
-  "bereich": "fach",
-  "prioritaet": "hoch",
-  "thema": "Theorie und Lehre",
-  "hinweis": "",
-  "seiten": 20,
-  "sprache": "en",
-  "rez_grund": "",
-  "rezension": false,
-  "buch": "",
-  "buchtitel": "",
-  "kategorie": "Theorie und Lehre",
-  "band": "",
-  "heft": "",
-  "seite": "1",
-  "hervorheben": false,
-  "themen": [
-   "Theorie"
-  ],
   "treffer": [],
   "quelle": "openalex"
  }
