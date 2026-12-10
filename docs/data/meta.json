@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-09T16:21+00:00",
+ "stand": "2026-12-10T17:58+00:00",
  "abruf_ab": "2023-01-01",
  "datenstand": 5,
  "neuabrufe": [
@@ -7,20 +7,20 @@
   "2026-11-02"
  ],
  "rezensionen_nach_grund": {
-  "Titel mit Autor": 20,
-  "keine": 220,
-  "kurz ohne Abstract": 205,
-  "Buch im Katalog": 3,
-  "Titelmuster": 4
+  "Titel mit Autor": 24,
+  "keine": 235,
+  "kurz ohne Abstract": 400,
+  "Titelmuster": 5,
+  "Buch im Katalog": 3
  },
  "posteingang_monate": 6,
- "artikel": 452,
+ "artikel": 667,
  "backlog": 3336,
- "neu_heute": 0,
+ "neu_heute": 215,
  "verworfen": {
-  "kein Open Access (kein Uni-Zugang)": 57,
-  "kein Artikel (Editorial, Inhaltsverzeichnis o. Ä.)": 12,
-  "Filter 'japan' nicht erfüllt": 196,
+  "kein Open Access (kein Uni-Zugang)": 56,
+  "kein Artikel (Editorial, Inhaltsverzeichnis o. Ä.)": 13,
+  "Filter 'japan' nicht erfüllt": 198,
   "Filter 'japan_und_geschichte_oder_thema' nicht erfüllt": 58,
   "vor der Edo-Zeit ohne zusätzliches Thema": 1,
   "Sprache es": 1,
@@ -101,10 +101,10 @@
   "Journal of Asian Studies": "40 über OpenAlex",
   "Review of Japanese Culture and Society": "0 über OpenAlex",
   "Asiatische Studien": "0 über OpenAlex",
-  "American Historical Review": "0 über OpenAlex",
+  "American Historical Review": "215 über Crossref (OpenAlex leer)",
   "Environmental History": "5 über OpenAlex",
-  "Environment and History": "7 über OpenAlex",
-  "Journal of Global History": "9 über OpenAlex",
+  "Environment and History": "6 über OpenAlex",
+  "Journal of Global History": "8 über OpenAlex",
   "Journal of World History": "0 über OpenAlex",
   "History and Theory": "12 über OpenAlex",
   "Past & Present": "5 über OpenAlex",
@@ -139,7 +139,7 @@
   "East Asian Science, Technology and Society": "4 über OpenAlex",
   "Journal of Korean Studies": "0 über OpenAlex",
   "Themensuche \"animal history\"": "1 über OpenAlex",
-  "Themensuche \"more-than-human\"": "16 über OpenAlex",
+  "Themensuche \"more-than-human\"": "18 über OpenAlex",
   "Themensuche multispecies": "11 über OpenAlex",
   "Themensuche \"teaching history\" university": "23 über OpenAlex",
   "Themensuche \"history education\" \"higher education\"": "10 über OpenAlex"
