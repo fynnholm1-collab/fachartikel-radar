@@ -790,6 +790,41 @@
   }
  },
  {
+  "id": "10.1093/pastj/gtag030",
+  "doi": "10.1093/pastj/gtag030",
+  "title": "The limits of imperial monopoly: the opium boom and the decline of the English East India Company",
+  "authors": [
+   "Hagar Zheng Gal"
+  ],
+  "abstract": "Since the 1820s the opium trade has persistently been interpreted as the economic foundation of British imperial dominance over China and India. I argue that the very emblematic phenomena of British opium hegemony in fact mark the limitations of British imperial power: both the vast scale of the nineteenth-century opium trade between India and the Qing Empire and the First Opium War. In turn, the persistent historiography of British domination itself stems from the political and disciplinary histories of China and Britain since the time of the trade. This article focuses primarily on the exponential increase in the trade’s scale between the 1820s and 1840s, and, using material from both private and state archives, demonstrates that the opium trade expanded through competition rather than monopoly. In place of coherent British imperial ‘will’, this new opium story reveals a fleeting coalescence of winning interest groups, ever in transition. No longer a story of domination, opium exposes an inter-imperial system in transformation, in which major economic changes arose from the blurred border territories of overlapping conquest empires, old and new.",
+  "url": "https://doi.org/10.1093/pastj/gtag030",
+  "oa_url": "",
+  "oa": false,
+  "published": "2026-12-10",
+  "added": "2026-12-11",
+  "journal": "Past & Present",
+  "bereich": "fach",
+  "prioritaet": "hoch",
+  "thema": "Globalgeschichte",
+  "hinweis": "",
+  "seiten": null,
+  "sprache": "en",
+  "rez_grund": "",
+  "rezension": false,
+  "buch": "",
+  "buchtitel": "",
+  "kategorie": "Globalgeschichte",
+  "band": "",
+  "heft": "",
+  "seite": "gtag030",
+  "hervorheben": false,
+  "themen": [
+   "Theorie"
+  ],
+  "treffer": [],
+  "quelle": "openalex"
+ },
+ {
   "id": "10.1080/13642529.2026.2774657",
   "doi": "10.1080/13642529.2026.2774657",
   "title": "How has Creative Assembly approached the concept of authenticity in historical game design?",
@@ -878,7 +913,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "matthew d c larsen and mark letteney ancient",
@@ -890,7 +925,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "Matthew D. C. Larsen and Mark Letteney. Ancient Mediterranean Incarceration",
@@ -918,7 +953,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "jaipreet virdi",
@@ -930,7 +965,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "Jaipreet Virdi",
@@ -944,7 +979,7 @@
   "doi": "10.1093/ahr/rhag449",
   "title": "Sara Farhan. Medical Education and the Making of Iraqi Doctors, 1869–1959",
   "authors": [
-   "Christopher S Rose"
+   "Christopher Rose"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag449",
@@ -958,7 +993,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "sara farhan medical education and the making of",
@@ -970,7 +1005,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "Sara Farhan. Medical Education and the Making of Iraqi Doctors, 1869–1959",
@@ -998,7 +1033,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "derek r peterson a popular history of idi",
@@ -1010,7 +1045,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "Derek R. Peterson. A Popular History of Idi Amins Uganda",
@@ -1038,7 +1073,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 3,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "houri berberian and talinn grigor the armenian woman",
@@ -1050,7 +1085,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "Houri Berberian and Talinn Grigor. The Armenian Woman, Minoritarian Agency, and the",
@@ -1064,7 +1099,7 @@
   "doi": "10.1093/ahr/rhag386",
   "title": "Tim Galsworthy. The Republican House Divided: Civil War Memory, Civil Rights, and the Transformation of the GOP",
   "authors": [
-   "Margaret Rung"
+   "Margaret C. Rung"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag386",
@@ -1078,7 +1113,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "tim galsworthy",
@@ -1090,7 +1125,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "Tim Galsworthy",
@@ -1118,7 +1153,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 3,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "sarah griswold",
@@ -1130,7 +1165,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "Sarah Griswold",
@@ -1158,7 +1193,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "pietro a shakarian",
@@ -1170,7 +1205,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "Pietro A. Shakarian",
@@ -1184,7 +1219,7 @@
   "doi": "10.1093/ahr/rhag552",
   "title": "Ruth Ginio. Conquest and Resistance in West Africa: The Jeandet Affair and the Illusion of Colonial Justice",
   "authors": [
-   "Benjamin N Lawrance"
+   "Benjamin Nicholas Lawrance"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag552",
@@ -1198,7 +1233,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "ruth ginio",
@@ -1210,7 +1245,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "Ruth Ginio",
@@ -1238,7 +1273,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "sarah bull",
@@ -1250,7 +1285,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "Sarah Bull",
@@ -1264,7 +1299,7 @@
   "doi": "10.1093/ahr/rhag482",
   "title": "Robert Shields Mevissen. The Danube Empire: An Environmental History of Habsburg State Building and Civic Engagement",
   "authors": [
-   "Luminita Gatejel"
+   "Luminiţa Gătejel"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag482",
@@ -1278,7 +1313,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "robert shields mevissen",
@@ -1292,7 +1327,7 @@
    "Umweltgeschichte"
   ],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "Robert Shields Mevissen",
@@ -1308,10 +1343,10 @@
   "authors": [
    "Joshua Arthurs"
   ],
-  "abstract": "Abstract Can decades of studying fascism prepare one for its apparent return? In this essay, the author draws on his experiences living and teaching in Appalachia during the ascendancy of Donald Trump to reflect on the affordances and limits of historical analogy, as well as historians’ role in responding to contemporary crises. In dialogue with his own research on Mussolini’s Italy, he proposes Alltagsgeschichte(the history of everyday life) as a framework for understanding political polarization and the fraying of social bonds in present-day America. While warnings about fascism often emphasize its spectacular elements—the strongman and his cult of personality, the destruction of democratic institutions, the wielding of state violence—he argues that we should also be attuned to its affective dimensions and quotidian practices of exclusion, atomization, resistance, and solidarity.",
+  "abstract": "Can decades of studying fascism prepare one for its apparent return? In this essay, the author draws on his experiences living and teaching in Appalachia during the ascendancy of Donald Trump to reflect on the affordances and limits of historical analogy, as well as historians’ role in responding to contemporary crises. In dialogue with his own research on Mussolini’s Italy, he proposes Alltagsgeschichte(the history of everyday life) as a framework for understanding political polarization and the fraying of social bonds in present-day America. While warnings about fascism often emphasize its spectacular elements—the strongman and his cult of personality, the destruction of democratic institutions, the wielding of state violence—he argues that we should also be attuned to its affective dimensions and quotidian practices of exclusion, atomization, resistance, and solidarity.",
   "url": "https://doi.org/10.1093/ahr/rhag337",
-  "oa_url": "",
-  "oa": false,
+  "oa_url": "https://doi.org/10.1093/ahr/rhag337",
+  "oa": true,
   "published": "2026-12-01",
   "added": "2026-12-10",
   "journal": "American Historical Review",
@@ -1320,7 +1355,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 11,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "",
   "rezension": false,
   "buch": "",
@@ -1334,7 +1369,7 @@
    "Lehre"
   ],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag342",
@@ -1355,7 +1390,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "edward berenson",
@@ -1367,7 +1402,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "Edward Berenson",
@@ -1395,7 +1430,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 3,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "mark aldrich",
@@ -1407,7 +1442,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "Mark Aldrich",
@@ -1435,7 +1470,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "martha c howell",
@@ -1447,7 +1482,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "Martha C. Howell",
@@ -1475,7 +1510,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "russell t moul",
@@ -1487,7 +1522,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "Russell T. Moul",
@@ -1501,7 +1536,7 @@
   "doi": "10.1093/ahr/rhag512",
   "title": "Mustafa Aksakal. The War That Made the Middle East: World War I and the End of the Ottoman Empire",
   "authors": [
-   "Eugene Rogan"
+   "Eugene Lawrence Rogan"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag512",
@@ -1515,7 +1550,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "mustafa aksakal",
@@ -1527,7 +1562,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "Mustafa Aksakal",
@@ -1555,7 +1590,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 3,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "paula a oppermann",
@@ -1567,7 +1602,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "Paula A. Oppermann",
@@ -1595,7 +1630,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "stefan peychev",
@@ -1607,7 +1642,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "Stefan Peychev",
@@ -1635,7 +1670,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "john burton kegel",
@@ -1647,7 +1682,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "John Burton Kegel",
@@ -1663,7 +1698,7 @@
   "authors": [
    "Elisabeth Leake"
   ],
-  "abstract": "Abstract Scholars have agreed that decolonization was more than the political and administrative fracturing of empires into independent nation-states and involved new forms of “worldmaking” and internationalism. However, such histories, while recognizing decolonization’s longer chronologies and incomplete nature, often overlook that decolonization was not merely a struggle between colonizer and colonized. Among anticolonial groups, a select few captured the levers of power in the wake of independence, while most activists were excluded. Consequently, political independence necessitated remobilization, as anticolonial actors continued to agitate for broader change. Drawing on the postindependence trajectory of the veteran campaigner Abdul Ghaffar Khan, this article explores how postindependence worldmaking aspirations were funneled into intrastate arenas and increasingly took the form of oppositional politics. In turn, it traces the ways in which decolonization’s meaning and practice continued to be contested within and among newly independent states, as different actors asserted competing views of political practice, national identity, and social norms. Oppositional groups ensured that anticolonial thought and action outlived political independence, affirming its simultaneously local and universal significance. In turn, the evolution of anticolonial movements into oppositional groups helps explain how the idea of “decolonizing” retains purchase today.",
+  "abstract": "Scholars have agreed that decolonization was more than the political and administrative fracturing of empires into independent nation-states and involved new forms of “worldmaking” and internationalism. However, such histories, while recognizing decolonization’s longer chronologies and incomplete nature, often overlook that decolonization was not merely a struggle between colonizer and colonized. Among anticolonial groups, a select few captured the levers of power in the wake of independence, while most activists were excluded. Consequently, political independence necessitated remobilization, as anticolonial actors continued to agitate for broader change. Drawing on the postindependence trajectory of the veteran campaigner Abdul Ghaffar Khan, this article explores how postindependence worldmaking aspirations were funneled into intrastate arenas and increasingly took the form of oppositional politics. In turn, it traces the ways in which decolonization’s meaning and practice continued to be contested within and among newly independent states, as different actors asserted competing views of political practice, national identity, and social norms. Oppositional groups ensured that anticolonial thought and action outlived political independence, affirming its simultaneously local and universal significance. In turn, the evolution of anticolonial movements into oppositional groups helps explain how the idea of “decolonizing” retains purchase today.",
   "url": "https://doi.org/10.1093/ahr/rhag335",
   "oa_url": "",
   "oa": false,
@@ -1675,7 +1710,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 29,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "",
   "rezension": false,
   "buch": "",
@@ -1687,7 +1722,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag349",
@@ -1708,7 +1743,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "jenifer l barclay and stefanie hunt kennedy eds",
@@ -1720,7 +1755,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "Jenifer L. Barclay and Stefanie Hunt-Kennedy, eds",
@@ -1748,7 +1783,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "katherine j parkin",
@@ -1760,7 +1795,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "Katherine J. Parkin",
@@ -1774,7 +1809,7 @@
   "doi": "10.1093/ahr/rhag394",
   "title": "László Borhi. Survival under Dictatorships: Life and Death in Nazi and Communist Regimes",
   "authors": [
-   "Emily R Gioielli"
+   "Emily R. Gioielli"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag394",
@@ -1788,7 +1823,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "lászló borhi",
@@ -1800,7 +1835,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "László Borhi",
@@ -1828,7 +1863,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "katja bruisch",
@@ -1840,7 +1875,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "Katja Bruisch",
@@ -1868,7 +1903,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "perry gauci",
@@ -1880,7 +1915,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "Perry Gauci",
@@ -1894,7 +1929,7 @@
   "doi": "10.1093/ahr/rhag502",
   "title": "Laura C. Forster. The Paris Commune in Britain: Radicals, Refugees, and Revolutionaries after 1871",
   "authors": [
-   "Thomas C Jones"
+   "Thomas C. Jones"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag502",
@@ -1908,7 +1943,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 3,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "laura c forster",
@@ -1920,7 +1955,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "Laura C. Forster",
@@ -1948,7 +1983,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "katrina navickas",
@@ -1960,7 +1995,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "Katrina Navickas",
@@ -1988,7 +2023,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 3,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "andré keil dictatorships and authoritarianism in modern german",
@@ -2000,7 +2035,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "André Keil. Dictatorships and Authoritarianism in Modern German History",
@@ -2014,7 +2049,7 @@
   "doi": "10.1093/ahr/rhag515",
   "title": "Im/Mobilities at the End of Empire",
   "authors": [
-   "Theodora Dragostinova"
+   "Theodora K. Dragostinova"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag515",
@@ -2028,7 +2063,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 6,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "",
   "rezension": false,
   "buch": "",
@@ -2040,7 +2075,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog_buch": false
  },
  {
@@ -2048,7 +2083,7 @@
   "doi": "10.1093/ahr/rhag458",
   "title": "Tobias Straumann. Out of Hitler’s Shadow: Debt, Guilt, and the German Economic Miracle",
   "authors": [
-   "Albrecht Ritschl"
+   "Albrecht O. Ritschl"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag458",
@@ -2062,7 +2097,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "tobias straumann out of hitlers shadow",
@@ -2074,7 +2109,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "Tobias Straumann. Out of Hitlers Shadow: Debt, Guilt, and the German Economic",
@@ -2102,7 +2137,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "giacomo macola a violent history",
@@ -2114,7 +2149,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "Giacomo Macola. A Violent History: Power and Conflict in the Congo Basin",
@@ -2142,7 +2177,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "claire e gherini slaverys medicine",
@@ -2154,7 +2189,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "Claire E. Gherini. Slaverys Medicine: Illness and Labor in the British Plantation",
@@ -2182,7 +2217,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "maud anne bracke",
@@ -2194,7 +2229,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "Maud Anne Bracke",
@@ -2222,7 +2257,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "karen auerbach",
@@ -2234,7 +2269,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "Karen Auerbach",
@@ -2262,7 +2297,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "amanda g madden",
@@ -2274,7 +2309,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "Amanda G. Madden",
@@ -2288,7 +2323,7 @@
   "doi": "10.1093/ahr/rhag547",
   "title": "Ivan Lee. Extradition and Empire: Sovereignty and Subjecthood in Hong Kong",
   "authors": [
-   "Christopher M Roberts"
+   "Christopher M. Roberts"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag547",
@@ -2302,7 +2337,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "ivan lee",
@@ -2314,7 +2349,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "Ivan Lee",
@@ -2342,7 +2377,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "william j glover",
@@ -2354,7 +2389,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "William J. Glover",
@@ -2382,7 +2417,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "caillan davenport behind caesars back",
@@ -2394,7 +2429,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "Caillan Davenport. Behind Caesars Back: Rumor, Gossip, and the Making of the",
@@ -2422,7 +2457,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "mostafa hussein",
@@ -2434,7 +2469,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "Mostafa Hussein",
@@ -2462,7 +2497,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "andrew johnstone",
@@ -2474,7 +2509,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "Andrew Johnstone",
@@ -2502,7 +2537,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "udi greenberg",
@@ -2514,7 +2549,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "Udi Greenberg",
@@ -2542,7 +2577,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "mayu fujikawa",
@@ -2554,7 +2589,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "Mayu Fujikawa",
@@ -2582,7 +2617,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "melanie arndt",
@@ -2597,7 +2632,7 @@
    "Globalgeschichte"
   ],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "Melanie Arndt",
@@ -2625,7 +2660,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "girija joshi",
@@ -2639,7 +2674,7 @@
    "Umweltgeschichte"
   ],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "Girija Joshi",
@@ -2667,7 +2702,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "martin jacobs",
@@ -2679,7 +2714,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "Martin Jacobs",
@@ -2707,7 +2742,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 3,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "edward baring",
@@ -2719,7 +2754,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "Edward Baring",
@@ -2733,7 +2768,7 @@
   "doi": "10.1093/ahr/rhag540",
   "title": "Hannah Shepherd. The Narrowing Sea: Fukuoka, Pusan, and the Rise and Fall of an Imperial Region",
   "authors": [
-   "Michael Kim"
+   "Michael H. Kim"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag540",
@@ -2747,7 +2782,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "hannah shepherd",
@@ -2759,7 +2794,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "Hannah Shepherd",
@@ -2773,9 +2808,9 @@
   "doi": "10.1093/ahr/rhag497",
   "title": "Uncertainties of Border-Making and Family-Making After the Great War",
   "authors": [
-   "Theodora Dragostinova"
+   "Theodora K. Dragostinova"
   ],
-  "abstract": "Abstract This article uses a microhistorical approach focused on one young woman to narrate the predicaments of borderland populations navigating the constantly shifting borders of Bulgaria, Greece, and the Ottoman Empire from 1912 to 1923. The young mother’s destiny became entangled with postwar disputes about the repatriation of refugees and military captives, in which matters of mobility and immobility were inextricably linked. Dealing with a fragmented archive, Dragostinova conceptualizes ways to detect the “archival whispers” of thrown-away people caught in limbo. Through the lens of uncertainty, she highlights how people experienced years of im/mobile displacement while borders, states, and family destinies constantly shifted in the transition from war to peace.",
+  "abstract": "This article uses a microhistorical approach focused on one young woman to narrate the predicaments of borderland populations navigating the constantly shifting borders of Bulgaria, Greece, and the Ottoman Empire from 1912 to 1923. The young mother’s destiny became entangled with postwar disputes about the repatriation of refugees and military captives, in which matters of mobility and immobility were inextricably linked. Dealing with a fragmented archive, Dragostinova conceptualizes ways to detect the “archival whispers” of thrown-away people caught in limbo. Through the lens of uncertainty, she highlights how people experienced years of im/mobile displacement while borders, states, and family destinies constantly shifted in the transition from war to peace.",
   "url": "https://doi.org/10.1093/ahr/rhag497",
   "oa_url": "",
   "oa": false,
@@ -2787,7 +2822,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 19,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "",
   "rezension": false,
   "buch": "",
@@ -2801,7 +2836,7 @@
    "Globalgeschichte"
   ],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag433",
@@ -2822,7 +2857,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "divya kannan",
@@ -2834,7 +2869,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "Divya Kannan",
@@ -2848,7 +2883,7 @@
   "doi": "10.1093/ahr/rhag506",
   "title": "Martin Kristoffer Hamre. Fascists of the World, Unite? A History of Fascist Internationalism in the 1930s",
   "authors": [
-   "Benjamin G Martin"
+   "Benjamin G. Martin"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag506",
@@ -2862,7 +2897,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "martin kristoffer hamre fascists of the world unite",
@@ -2874,7 +2909,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "Martin Kristoffer Hamre. Fascists of the World, Unite? A History of Fascist",
@@ -2888,7 +2923,7 @@
   "doi": "10.1093/ahr/rhag484",
   "title": "Stephanie Hassell. Slavery and Religious Conversion in Portugal’s Indian Empire, 1500–1700",
   "authors": [
-   "Jorge Flores"
+   "Jorge Manuel Flores"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag484",
@@ -2902,7 +2937,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "stephanie hassell slavery and religious conversion in portugals",
@@ -2914,7 +2949,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "Stephanie Hassell. Slavery and Religious Conversion in Portugals Indian Empire, 1500–1700",
@@ -2929,9 +2964,9 @@
   "title": "Losing and Finding Charlotte Dugée",
   "authors": [
    "Meghan K Roberts",
-   "Laurie M Wood"
+   "Laurie M. Wood"
   ],
-  "abstract": "Abstract Charlotte Dugée, a free woman of mixed race from Saint-Domingue, arrived in French Guiana in 1764 as a crown-appointed illustrator licensed to work on natural history. She spent months drawing and painting on a botanical and cartographic expedition in 1766–67. And then one day, she disappeared alongside an unnamed enslaved woman. How did Dugée come to be in the Guyanese forest? Where might she have come from? How might she have acquired the training and social connections necessary to earn royal recognition of her skills? And why might she and the enslaved woman have run away? Drawing on a kaleidoscopic model of interpretation, we propose a series of shifting possibilities that together illuminate how an elite woman of color may have been found, and then lost, in the world of eighteenth-century French science.",
+  "abstract": "Charlotte Dugée, a free woman of mixed race from Saint-Domingue, arrived in French Guiana in 1764 as a crown-appointed illustrator licensed to work on natural history. She spent months drawing and painting on a botanical and cartographic expedition in 1766–67. And then one day, she disappeared alongside an unnamed enslaved woman. How did Dugée come to be in the Guyanese forest? Where might she have come from? How might she have acquired the training and social connections necessary to earn royal recognition of her skills? And why might she and the enslaved woman have run away? Drawing on a kaleidoscopic model of interpretation, we propose a series of shifting possibilities that together illuminate how an elite woman of color may have been found, and then lost, in the world of eighteenth-century French science.",
   "url": "https://doi.org/10.1093/ahr/rhag422",
   "oa_url": "",
   "oa": false,
@@ -2943,7 +2978,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 32,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "",
   "rezension": false,
   "buch": "",
@@ -2957,14 +2992,14 @@
    "Umweltgeschichte"
   ],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag446",
   "doi": "10.1093/ahr/rhag446",
   "title": "Jessica Ratcliff. Monopolizing Knowledge: The East India Company and Britain’s Second Scientific Revolution",
   "authors": [
-   "Charlotte Rossler"
+   "Charlotte Rössler"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag446",
@@ -2978,7 +3013,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "jessica ratcliff",
@@ -2990,7 +3025,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "Jessica Ratcliff",
@@ -3004,7 +3039,7 @@
   "doi": "10.1093/ahr/rhag344",
   "title": "Akhil Reed Amar. Born Equal: Remaking America’s Constitution, 1840–1920",
   "authors": [
-   "David Carlson"
+   "David H Carlson"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag344",
@@ -3018,7 +3053,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "akhil reed amar",
@@ -3030,7 +3065,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "Akhil Reed Amar",
@@ -3058,7 +3093,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 3,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "charles schaefer",
@@ -3070,7 +3105,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "Charles Schaefer",
@@ -3098,7 +3133,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 10,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "",
   "rezension": false,
   "buch": "",
@@ -3112,7 +3147,7 @@
    "Globalgeschichte"
   ],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog_buch": false
  },
  {
@@ -3134,7 +3169,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "james grehan",
@@ -3146,7 +3181,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "James Grehan",
@@ -3174,7 +3209,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "daniel k williams abortion and americas churches",
@@ -3186,7 +3221,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "Daniel K. Williams. Abortion and Americas Churches: A Religious History of Roe",
@@ -3214,7 +3249,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "roger chickering the german empire 1871 1918",
@@ -3226,7 +3261,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "Roger Chickering. The German Empire, 1871–1918",
@@ -3254,7 +3289,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "eva plach",
@@ -3266,7 +3301,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "Eva Plach",
@@ -3280,7 +3315,7 @@
   "doi": "10.1093/ahr/rhag531",
   "title": "John J. Harney. Dreams of a Young Republic: The American Vincentians in China",
   "authors": [
-   "Anthony E Clark"
+   "Anthony E. Clark"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag531",
@@ -3294,7 +3329,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "john j harney",
@@ -3306,7 +3341,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "John J. Harney",
@@ -3320,7 +3355,7 @@
   "doi": "10.1093/ahr/rhag475",
   "title": "Celia Applegate. The Work of Music: Labor and Creativity in Germany’s Long Nineteenth Century",
   "authors": [
-   "Alexandra Hui"
+   "Alexandra E. Hui"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag475",
@@ -3334,7 +3369,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "celia applegate",
@@ -3346,7 +3381,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "Celia Applegate",
@@ -3360,7 +3395,7 @@
   "doi": "10.1093/ahr/rhag414",
   "title": "Renata Keller. The Fate of the Americas: The Cuban Missile Crisis and the Hemispheric Cold War",
   "authors": [
-   "Jennifer Lambe"
+   "Jennifer Lynn Lambe"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag414",
@@ -3374,7 +3409,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "renata keller",
@@ -3386,7 +3421,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "Renata Keller",
@@ -3414,7 +3449,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "danielle beaujon",
@@ -3426,7 +3461,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "Danielle Beaujon",
@@ -3454,7 +3489,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "marianna dudley",
@@ -3466,7 +3501,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog": {
    "isbn": "",
    "suche": "Marianna Dudley",
@@ -3480,7 +3515,7 @@
   "doi": "10.1093/ahr/rhag491",
   "title": "Rebecca Carter-Chand. Christian Internationalism and German Belonging: The Salvation Army from Imperial Germany to Nazism",
   "authors": [
-   "Andrew M Eason"
+   "Andrew M. Eason"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag491",
@@ -3494,7 +3529,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "rebecca carter chand",
@@ -3506,12 +3541,19 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Rebecca Carter-Chand",
+   "buchtitel": "Rebecca Carter-Chand",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Rebecca+Carter-Chand&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag492",
   "doi": "10.1093/ahr/rhag492",
-  "title": "Alessandra Tarquini. Jews and the Italian Left: Socialism, Zionism, and Antisemitism from 1892 to 1992 . Translated by Max Matukhin",
+  "title": "Alessandra Tarquini. Jews and the Italian Left: Socialism, Zionism, and Antisemitism from 1892 to 1992. Translated by Max Matukhin",
   "authors": [
    "Matteo Perissinotto"
   ],
@@ -3527,7 +3569,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "Titel mit Autor",
   "rezension": true,
   "buch": "alessandra tarquini",
@@ -3539,14 +3581,21 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Alessandra Tarquini",
+   "buchtitel": "Alessandra Tarquini",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Alessandra+Tarquini&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag534",
   "doi": "10.1093/ahr/rhag534",
   "title": "Geoffrey Robinson and Douglas Kammen. Exposed: A Visual History of the Destruction of the Indonesian Left",
   "authors": [
-   "Hongxuan Lin"
+   "Lin Hongxuan"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag534",
@@ -3560,7 +3609,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "geoffrey robinson and douglas kammen",
@@ -3572,7 +3621,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Geoffrey Robinson and Douglas Kammen",
+   "buchtitel": "Geoffrey Robinson and Douglas Kammen",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Geoffrey+Robinson+and+Douglas+Kammen&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag376",
@@ -3593,7 +3649,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "michael e neagle",
@@ -3605,14 +3661,21 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Michael E. Neagle",
+   "buchtitel": "Michael E. Neagle",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Michael+E.+Neagle&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag419",
   "doi": "10.1093/ahr/rhag419",
   "title": "A. James Hammerton. Love, Class and Empire: An English Family Saga in the Middle East",
   "authors": [
-   "Claire C Arnold"
+   "Claire C. Arnold"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag419",
@@ -3626,7 +3689,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "a james hammerton",
@@ -3638,7 +3701,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "A. James Hammerton",
+   "buchtitel": "A. James Hammerton",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=A.+James+Hammerton&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag511",
@@ -3659,7 +3729,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "chih hsin huang",
@@ -3671,7 +3741,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Chih-Hsin Huang",
+   "buchtitel": "Chih-Hsin Huang",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Chih-Hsin+Huang&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag381",
@@ -3692,7 +3769,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "golnar nikpour",
@@ -3704,7 +3781,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Golnar Nikpour",
+   "buchtitel": "Golnar Nikpour",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Golnar+Nikpour&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag539",
@@ -3725,7 +3809,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "masako endo",
@@ -3737,14 +3821,21 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Masako Endo",
+   "buchtitel": "Masako Endo",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Masako+Endo&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag338",
   "doi": "10.1093/ahr/rhag338",
   "title": "Frances Kolb Turnbell. Spanish Louisiana: Contest for Borderlands, 1763–1803",
   "authors": [
-   "Francis X Galan"
+   "Francis X. Galán"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag338",
@@ -3758,7 +3849,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "frances kolb turnbell",
@@ -3770,7 +3861,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Frances Kolb Turnbell",
+   "buchtitel": "Frances Kolb Turnbell",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Frances+Kolb+Turnbell&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag530",
@@ -3791,7 +3889,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 3,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "joan judge",
@@ -3803,14 +3901,21 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Joan Judge",
+   "buchtitel": "Joan Judge",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Joan+Judge&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag477",
   "doi": "10.1093/ahr/rhag477",
   "title": "Hannes Ziegler. Coastal Policing in Eighteenth-Century Britain: The Riddle of the Coast, c.1660–1822",
   "authors": [
-   "Craig Lambert"
+   "Craig L. Lambert"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag477",
@@ -3824,7 +3929,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "hannes ziegler coastal policing in eighteenth century britain",
@@ -3836,14 +3941,21 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Hannes Ziegler. Coastal Policing in Eighteenth-Century Britain: The Riddle of the Coast,",
+   "buchtitel": "Hannes Ziegler. Coastal Policing in Eighteenth-Century Britain: The Riddle of the Coast,",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Hannes+Ziegler.+Coastal+Policing+in+Eighteenth-Century+Britain%3A+The+Riddle+of+the+Coast%2C&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag393",
   "doi": "10.1093/ahr/rhag393",
   "title": "Faisal Chaudhry. South Asia, the British Empire, and the Rise of Classical Legal Thought",
   "authors": [
-   "Sarath Pillai"
+   "S. Devadas Pillai"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag393",
@@ -3857,7 +3969,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "faisal chaudhry south asia the british empire and",
@@ -3869,14 +3981,21 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Faisal Chaudhry. South Asia, the British Empire, and the Rise of Classical",
+   "buchtitel": "Faisal Chaudhry. South Asia, the British Empire, and the Rise of Classical",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Faisal+Chaudhry.+South+Asia%2C+the+British+Empire%2C+and+the+Rise+of+Classical&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag464",
   "doi": "10.1093/ahr/rhag464",
   "title": "Kilian Harrer. Devout and Defiant: How Pilgrims Shaped the Franco-German Borderlands in the Age of Revolutions",
   "authors": [
-   "Daniel J Watkins"
+   "Daniel J. Watkins"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag464",
@@ -3890,7 +4009,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 3,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "kilian harrer",
@@ -3902,14 +4021,21 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Kilian Harrer",
+   "buchtitel": "Kilian Harrer",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Kilian+Harrer&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag454",
   "doi": "10.1093/ahr/rhag454",
   "title": "Alistair S. Wright. Revolution and Civil War in North Russia: Karelia and the Murmansk Region, 1917–1920",
   "authors": [
-   "Erik C Landis"
+   "Erik C. Landis"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag454",
@@ -3923,7 +4049,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "alistair s wright",
@@ -3935,14 +4061,21 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Alistair S. Wright",
+   "buchtitel": "Alistair S. Wright",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Alistair+S.+Wright&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag392",
   "doi": "10.1093/ahr/rhag392",
   "title": "Andra B. Chastain. Chile Underground: The Santiago Metro and the Struggle for a Rational City",
   "authors": [
-   "Daniela Samur"
+   "Daniela Samur Duque"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag392",
@@ -3956,7 +4089,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "andra b chastain",
@@ -3968,7 +4101,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Andra B. Chastain",
+   "buchtitel": "Andra B. Chastain",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Andra+B.+Chastain&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag367",
@@ -3989,7 +4129,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "john n blanton",
@@ -4001,7 +4141,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "John N. Blanton",
+   "buchtitel": "John N. Blanton",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=John+N.+Blanton&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag496",
@@ -4022,7 +4169,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 4,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "Titel mit Autor",
   "rezension": true,
   "buch": "comment",
@@ -4034,7 +4181,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Comment",
+   "buchtitel": "Comment",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Comment&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag505",
@@ -4055,7 +4209,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "mary carruthers meditation invention and designing thought in",
@@ -4067,14 +4221,21 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Mary Carruthers. Meditation, Invention, and Designing Thought in the Augustinian Middle Ages",
+   "buchtitel": "Mary Carruthers. Meditation, Invention, and Designing Thought in the Augustinian Middle Ages",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Mary+Carruthers.+Meditation%2C+Invention%2C+and+Designing+Thought+in+the+Augustinian+Middle+Ages&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag535",
   "doi": "10.1093/ahr/rhag535",
   "title": "Van Nguyen-Marshall. Between War and the State: Civil Society in South Vietnam, 1954–1974",
   "authors": [
-   "An Thuy Nguyen"
+   "An Thùy Nguyễn"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag535",
@@ -4088,7 +4249,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "van nguyen marshall",
@@ -4100,14 +4261,21 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Van Nguyen-Marshall",
+   "buchtitel": "Van Nguyen-Marshall",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Van+Nguyen-Marshall&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag450",
   "doi": "10.1093/ahr/rhag450",
   "title": "Sandra McGee Deutsch and Jorge A. Nállim, eds. Antifascism(s) in Latin America and the Caribbean: From the Margins to the Center",
   "authors": [
-   "Daniel G Kressel"
+   "Daniel Gunnar Kressel"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag450",
@@ -4121,7 +4289,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "sandra mcgee deutsch and jorge a nállim eds",
@@ -4133,7 +4301,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Sandra McGee Deutsch and Jorge A. Nállim, eds. Antifascism(s) in Latin America",
+   "buchtitel": "Sandra McGee Deutsch and Jorge A. Nállim, eds. Antifascism(s) in Latin America",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Sandra+McGee+Deutsch+and+Jorge+A.+N%C3%A1llim%2C+eds.+Antifascism%28s%29+in+Latin+America&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag545",
@@ -4154,7 +4329,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "david grummitt",
@@ -4166,7 +4341,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "David Grummitt",
+   "buchtitel": "David Grummitt",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=David+Grummitt&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag494",
@@ -4175,7 +4357,7 @@
   "authors": [
    "Monica Black"
   ],
-  "abstract": "Abstract An Unnervingly Singular Present” asks whether the mode of rationality that buttresses historical thinking and historical practice is in the process of being overwhelmed, or even is already a relic of a past we do not yet recognize as defunct.",
+  "abstract": "An Unnervingly Singular Present” asks whether the mode of rationality that buttresses historical thinking and historical practice is in the process of being overwhelmed, or even is already a relic of a past we do not yet recognize as defunct.",
   "url": "https://doi.org/10.1093/ahr/rhag494",
   "oa_url": "",
   "oa": false,
@@ -4187,7 +4369,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 11,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "",
   "rezension": false,
   "buch": "",
@@ -4199,7 +4381,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag370",
@@ -4220,7 +4402,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "cheryl troupe",
@@ -4232,7 +4414,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Cheryl Troupe",
+   "buchtitel": "Cheryl Troupe",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Cheryl+Troupe&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag345",
@@ -4253,7 +4442,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 1,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "jess libow",
@@ -4265,7 +4454,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Jess Libow",
+   "buchtitel": "Jess Libow",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Jess+Libow&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag438",
@@ -4286,7 +4482,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "patrick luiz sullivan de oliveira",
@@ -4298,7 +4494,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Patrick Luiz Sullivan De Oliveira",
+   "buchtitel": "Patrick Luiz Sullivan De Oliveira",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Patrick+Luiz+Sullivan+De+Oliveira&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag387",
@@ -4319,7 +4522,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "jackson pind students",
@@ -4331,14 +4534,21 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Jackson Pind. Students",
+   "buchtitel": "Jackson Pind. Students",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Jackson+Pind.+Students&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag340",
   "doi": "10.1093/ahr/rhag340",
   "title": "Shaun Richman. We Always Had a Union: The New York Hotel Workers’ Union, 1912–1953",
   "authors": [
-   "Kim Phillips-Fein"
+   "Kim Phillips‐Fein"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag340",
@@ -4352,7 +4562,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "shaun richman",
@@ -4364,14 +4574,21 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Shaun Richman",
+   "buchtitel": "Shaun Richman",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Shaun+Richman&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag388",
   "doi": "10.1093/ahr/rhag388",
-  "title": "Jameson R. Sweet. Mixed-Blood Histories: Race, Law, and Dakota Indians in the Nineteenth-Century Midwest . University of Minnesota Press, 2025. Pp. 344. Paper $30.00",
+  "title": "Jameson R. Sweet. Mixed-Blood Histories: Race, Law, and Dakota Indians in the Nineteenth-Century Midwest. University of Minnesota Press, 2025. Pp. 344. Paper $30.00",
   "authors": [
-   "Carol L Higham"
+   "Carol L. Higham"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag388",
@@ -4385,7 +4602,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "Titelmuster",
   "rezension": true,
   "buch": "jameson r sweet mixed blood histories",
@@ -4397,7 +4614,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Jameson R. Sweet. Mixed-Blood Histories: Race, Law, and Dakota Indians in the",
+   "buchtitel": "Jameson R. Sweet. Mixed-Blood Histories: Race, Law, and Dakota Indians in the",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Jameson+R.+Sweet.+Mixed-Blood+Histories%3A+Race%2C+Law%2C+and+Dakota+Indians+in+the&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag398",
@@ -4418,7 +4642,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "james b collins",
@@ -4430,14 +4654,21 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "James B. Collins",
+   "buchtitel": "James B. Collins",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=James+B.+Collins&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag360",
   "doi": "10.1093/ahr/rhag360",
   "title": "Beth Lew-Williams. John Doe Chinaman: A Forgotten History of Chinese Life Under American Racial Law",
   "authors": [
-   "Thomas H Cox"
+   "Thomas H. Cox"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag360",
@@ -4451,7 +4682,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "beth lew williams",
@@ -4463,7 +4694,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Beth Lew-Williams",
+   "buchtitel": "Beth Lew-Williams",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Beth+Lew-Williams&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag538",
@@ -4484,7 +4722,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "helen hardacre with yoko suemoto shinto shrines in",
@@ -4496,7 +4734,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Helen Hardacre with Yoko Suemoto. Shinto Shrines in Prewar and Wartime Japan",
+   "buchtitel": "Helen Hardacre with Yoko Suemoto. Shinto Shrines in Prewar and Wartime Japan",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Helen+Hardacre+with+Yoko+Suemoto.+Shinto+Shrines+in+Prewar+and+Wartime+Japan&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag356",
@@ -4517,7 +4762,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 3,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "david tyroler romine",
@@ -4529,7 +4774,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "David Tyroler Romine",
+   "buchtitel": "David Tyroler Romine",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=David+Tyroler+Romine&type=allfields",
+   "status": "unsicher"
+  }
  },
  {
   "id": "10.1093/ahr/rhag408",
@@ -4550,7 +4802,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "rachel e johnson voice silence and gender in",
@@ -4562,14 +4814,21 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Rachel E. Johnson. Voice, Silence and Gender in South Africas Anti-Apartheid Struggle:",
+   "buchtitel": "Rachel E. Johnson. Voice, Silence and Gender in South Africas Anti-Apartheid Struggle:",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Rachel+E.+Johnson.+Voice%2C+Silence+and+Gender+in+South+Africas+Anti-Apartheid+Struggle%3A&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag524",
   "doi": "10.1093/ahr/rhag524",
   "title": "Rudi Batzell. Organizing Workers in the Shadow of Slavery: Global Inequality, Racial Boundaries, and the Rise of Unions in American and British Capitalism, 1870–1929",
   "authors": [
-   "Michael K Rosenow"
+   "Michael K. Rosenow"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag524",
@@ -4583,7 +4842,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "rudi batzell",
@@ -4597,7 +4856,14 @@
    "Globalgeschichte"
   ],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Rudi Batzell",
+   "buchtitel": "Rudi Batzell",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Rudi+Batzell&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag413",
@@ -4618,7 +4884,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "james de lorenzi feasting on history ethiopia and",
@@ -4630,14 +4896,21 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "James De Lorenzi. Feasting on History. Ethiopia and the Orientalists",
+   "buchtitel": "James De Lorenzi. Feasting on History. Ethiopia and the Orientalists",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=James+De+Lorenzi.+Feasting+on+History.+Ethiopia+and+the+Orientalists&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag441",
   "doi": "10.1093/ahr/rhag441",
   "title": "Alexandre Sumpf. The Unfound Peace: Disabled Veterans in Interwar Soviet Union",
   "authors": [
-   "Thomas C Stevens"
+   "Thomas Stevens"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag441",
@@ -4651,7 +4924,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 3,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "alexandre sumpf",
@@ -4663,7 +4936,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Alexandre Sumpf",
+   "buchtitel": "Alexandre Sumpf",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Alexandre+Sumpf&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag382",
@@ -4684,7 +4964,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "boğaç a ergene",
@@ -4696,7 +4976,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Boğaç A. Ergene",
+   "buchtitel": "Boğaç A. Ergene",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Bo%C4%9Fa%C3%A7+A.+Ergene&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag372",
@@ -4717,7 +5004,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 3,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "rené esparza",
@@ -4729,7 +5016,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "René Esparza",
+   "buchtitel": "René Esparza",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Ren%C3%A9+Esparza&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag424",
@@ -4750,7 +5044,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "david mcnally",
@@ -4762,7 +5056,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "David McNally",
+   "buchtitel": "David McNally",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=David+McNally&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag465",
@@ -4783,7 +5084,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "denise z davidson",
@@ -4795,7 +5096,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Denise Z. Davidson",
+   "buchtitel": "Denise Z. Davidson",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Denise+Z.+Davidson&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag468",
@@ -4816,7 +5124,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "katharine kennedy",
@@ -4828,7 +5136,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Katharine Kennedy",
+   "buchtitel": "Katharine Kennedy",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Katharine+Kennedy&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag428",
@@ -4849,7 +5164,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 3,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "astrid rasch",
@@ -4861,7 +5176,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Astrid Rasch",
+   "buchtitel": "Astrid Rasch",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Astrid+Rasch&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag519",
@@ -4882,7 +5204,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 6,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "",
   "rezension": false,
   "buch": "",
@@ -4894,7 +5216,7 @@
   "hervorheben": true,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref",
+  "quelle": "openalex",
   "katalog_buch": false
  },
  {
@@ -4916,7 +5238,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "joshua davies freedom slavery and englands medieval past",
@@ -4930,7 +5252,14 @@
    "Globalgeschichte"
   ],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Joshua Davies. Freedom, Slavery, and Englands Medieval Past: Anglo-Saxonist Entanglements",
+   "buchtitel": "Joshua Davies. Freedom, Slavery, and Englands Medieval Past: Anglo-Saxonist Entanglements",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Joshua+Davies.+Freedom%2C+Slavery%2C+and+Englands+Medieval+Past%3A+Anglo-Saxonist+Entanglements&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag543",
@@ -4951,7 +5280,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "mrinalini venkateswaran",
@@ -4963,14 +5292,21 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Mrinalini Venkateswaran",
+   "buchtitel": "Mrinalini Venkateswaran",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Mrinalini+Venkateswaran&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag447",
   "doi": "10.1093/ahr/rhag447",
   "title": "Catherine Conybeare. Augustine the African",
   "authors": [
-   "Christopher M Blunda"
+   "Christopher M. Blunda"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag447",
@@ -4984,7 +5320,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "catherine conybeare augustine the african",
@@ -4996,7 +5332,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Catherine Conybeare. Augustine the African",
+   "buchtitel": "Catherine Conybeare. Augustine the African",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Catherine+Conybeare.+Augustine+the+African&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag350",
@@ -5017,7 +5360,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "stephen m koeth",
@@ -5029,7 +5372,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Stephen M. Koeth",
+   "buchtitel": "Stephen M. Koeth",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Stephen+M.+Koeth&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag421",
@@ -5050,7 +5400,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "simon cooke illustrating the victorian supernatural",
@@ -5062,7 +5412,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Simon Cooke. Illustrating the Victorian Supernatural",
+   "buchtitel": "Simon Cooke. Illustrating the Victorian Supernatural",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Simon+Cooke.+Illustrating+the+Victorian+Supernatural&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag435",
@@ -5083,7 +5440,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "allan i macinnes",
@@ -5095,12 +5452,19 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Allan I. Macinnes",
+   "buchtitel": "Allan I. Macinnes",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Allan+I.+Macinnes&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag489",
   "doi": "10.1093/ahr/rhag489",
-  "title": "Martin Previšić. Tito’s Gulag: A History of the Prison Island of Goli Otok . Translated by Desmond Maurer and Johannah Maurer",
+  "title": "Martin Previšić. Tito’s Gulag: A History of the Prison Island of Goli Otok. Translated by Desmond Maurer and Johannah Maurer",
   "authors": [
    "Lilia Topouzova"
   ],
@@ -5116,7 +5480,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 3,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "Titel mit Autor",
   "rezension": true,
   "buch": "martin previšić titos gulag",
@@ -5128,7 +5492,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Martin Previšić. Titos Gulag: A History of the Prison Island of Goli",
+   "buchtitel": "Martin Previšić. Titos Gulag: A History of the Prison Island of Goli",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Martin+Previ%C5%A1i%C4%87.+Titos+Gulag%3A+A+History+of+the+Prison+Island+of+Goli&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag504",
@@ -5149,7 +5520,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "christina m heckman work and its representations in",
@@ -5161,14 +5532,21 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Christina M. Heckman. Work and its Representations in Early Medieval Saints Lives",
+   "buchtitel": "Christina M. Heckman. Work and its Representations in Early Medieval Saints Lives",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Christina+M.+Heckman.+Work+and+its+Representations+in+Early+Medieval+Saints+Lives&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag362",
   "doi": "10.1093/ahr/rhag362",
   "title": "Antwain K. Hunter. A Precarious Balance: Firearms, Race, and Community in North Carolina, 1715–1865",
   "authors": [
-   "Joseph P Reidy"
+   "Joseph P. Reidy"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag362",
@@ -5182,7 +5560,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "antwain k hunter a precarious balance",
@@ -5194,7 +5572,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Antwain K. Hunter. A Precarious Balance: Firearms, Race, and Community in North",
+   "buchtitel": "Antwain K. Hunter. A Precarious Balance: Firearms, Race, and Community in North",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Antwain+K.+Hunter.+A+Precarious+Balance%3A+Firearms%2C+Race%2C+and+Community+in+North&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag467",
@@ -5215,7 +5600,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "karolina morawska sexuality in medieval poland in a",
@@ -5227,14 +5612,21 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Karolina Morawska. Sexuality in Medieval Poland in a European Context",
+   "buchtitel": "Karolina Morawska. Sexuality in Medieval Poland in a European Context",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Karolina+Morawska.+Sexuality+in+Medieval+Poland+in+a+European+Context&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag459",
   "doi": "10.1093/ahr/rhag459",
   "title": "Michael L. Satlow. An Enchanted World: The Shared Religious Landscape of Late Antiquity",
   "authors": [
-   "Douglas Boin"
+   "Douglas Ryan Boin"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag459",
@@ -5248,7 +5640,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "michael l satlow",
@@ -5262,7 +5654,14 @@
    "Umweltgeschichte"
   ],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Michael L. Satlow",
+   "buchtitel": "Michael L. Satlow",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Michael+L.+Satlow&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag529",
@@ -5283,7 +5682,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "anna hájková",
@@ -5295,7 +5694,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Anna Hájková",
+   "buchtitel": "Anna Hájková",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Anna+H%C3%A1jkov%C3%A1&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag453",
@@ -5316,7 +5722,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "jake p smith",
@@ -5328,7 +5734,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Jake P. Smith",
+   "buchtitel": "Jake P. Smith",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Jake+P.+Smith&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag518",
@@ -5349,7 +5762,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 3,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "david s fogelsong ivan kurilla and victoria i",
@@ -5361,12 +5774,19 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "David S. Fogelsong, Ivan Kurilla, and Victoria I. Zhuravleva",
+   "buchtitel": "David S. Fogelsong, Ivan Kurilla, and Victoria I. Zhuravleva",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=David+S.+Fogelsong%2C+Ivan+Kurilla%2C+and+Victoria+I.+Zhuravleva&type=allfields",
+   "status": "unsicher"
+  }
  },
  {
   "id": "10.1093/ahr/rhag396",
   "doi": "10.1093/ahr/rhag396",
-  "title": "Pascale Dubus. Les météores : Peindre la tempête à la Renaissance , ed. Thomas Golsenne",
+  "title": "Pascale Dubus. Les météores : Peindre la tempête à la Renaissance, ed. Thomas Golsenne",
   "authors": [
    "Sara Caputo"
   ],
@@ -5382,11 +5802,11 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "pascale dubus les météores",
-  "buchtitel": "Pascale Dubus. Les météores : Peindre la tempête à la Renaissance ,",
+  "buchtitel": "Pascale Dubus. Les météores : Peindre la tempête à la Renaissance, ed.",
   "kategorie": "Globalgeschichte",
   "band": "131",
   "heft": "4",
@@ -5394,7 +5814,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Pascale Dubus. Les météores : Peindre la tempête à la Renaissance, ed.",
+   "buchtitel": "Pascale Dubus. Les météores : Peindre la tempête à la Renaissance, ed.",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Pascale+Dubus.+Les+m%C3%A9t%C3%A9ores+%3A+Peindre+la+temp%C3%AAte+%C3%A0+la+Renaissance%2C+ed.&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag432",
@@ -5415,7 +5842,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "andrew schonebaum",
@@ -5427,14 +5854,21 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Andrew Schonebaum",
+   "buchtitel": "Andrew Schonebaum",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Andrew+Schonebaum&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag352",
   "doi": "10.1093/ahr/rhag352",
   "title": "Michael E. Jirik. Dissenting Forces: A History of Abolition and Black Thought in Higher Learning",
   "authors": [
-   "Brian A Robinson"
+   "Brian A. Robinson"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag352",
@@ -5448,7 +5882,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "michael e jirik",
@@ -5460,7 +5894,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Michael E. Jirik",
+   "buchtitel": "Michael E. Jirik",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Michael+E.+Jirik&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag416",
@@ -5481,7 +5922,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "rachel sandwell",
@@ -5493,14 +5934,21 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Rachel Sandwell",
+   "buchtitel": "Rachel Sandwell",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Rachel+Sandwell&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag490",
   "doi": "10.1093/ahr/rhag490",
   "title": "Pieter M. Judson and Tara Zahra. The Great War and the Transformation of Habsburg Central Europe",
   "authors": [
-   "Jakub Beneš"
+   "Jakub S. Beneš"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag490",
@@ -5514,7 +5962,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "pieter m judson and tara zahra the great",
@@ -5526,14 +5974,21 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Pieter M. Judson and Tara Zahra. The Great War and the Transformation",
+   "buchtitel": "Pieter M. Judson and Tara Zahra. The Great War and the Transformation",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Pieter+M.+Judson+and+Tara+Zahra.+The+Great+War+and+the+Transformation&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag550",
   "doi": "10.1093/ahr/rhag550",
   "title": "John Tutino. The Bajío Revolution: Remaking Capitalism, Community, and Patriarchy in Mexico, North America, and the World",
   "authors": [
-   "Oscar S Zárate"
+   "Oscar Sergio Zárate"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag550",
@@ -5547,7 +6002,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "john tutino",
@@ -5559,7 +6014,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag548",
@@ -5580,7 +6035,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "prakash kumar a history of indias green revolution",
@@ -5592,14 +6047,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag357",
   "doi": "10.1093/ahr/rhag357",
   "title": "Coll Thrush. Wrecked: Unsettling Histories from the Graveyard of the Pacific",
   "authors": [
-   "Douglas Sackman"
+   "Douglas Cazaux Sackman"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag357",
@@ -5613,7 +6068,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "coll thrush",
@@ -5625,7 +6080,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag536",
@@ -5646,7 +6101,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "jiayan zhang",
@@ -5658,7 +6113,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag533",
@@ -5679,7 +6134,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "kristin roebuck",
@@ -5691,14 +6146,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag377",
   "doi": "10.1093/ahr/rhag377",
   "title": "Katherine E. Rohrer. Daughters of Divinity: Evangelical Protestant Christianity and the Making of a New Southern Woman, 1830–1930",
   "authors": [
-   "Kimberly Kellison"
+   "Kimberly R. Kellison"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag377",
@@ -5712,7 +6167,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "katherine e rohrer",
@@ -5724,7 +6179,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag397",
@@ -5745,7 +6200,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "anna luna post galileos fame",
@@ -5757,7 +6212,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag500",
@@ -5778,7 +6233,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 6,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "Titel mit Autor",
   "rezension": true,
   "buch": "comment",
@@ -5790,7 +6245,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag516",
@@ -5811,7 +6266,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "piet van cruyningen farming the north sea coast",
@@ -5823,14 +6278,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag472",
   "doi": "10.1093/ahr/rhag472",
   "title": "Colleen M. Moore. The Peasants’ War: Russia’s Home Front in the First World War and the End of the Autocracy",
   "authors": [
-   "Mark R Baker"
+   "Mark Baker"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag472",
@@ -5844,7 +6299,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "colleen m moore the peasants war",
@@ -5856,14 +6311,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag434",
   "doi": "10.1093/ahr/rhag434",
   "title": "Fahad Ahmad Bishara. Monsoon Voyagers: An Indian Ocean History",
   "authors": [
-   "Itamar Toussia Cohen"
+   "Itamar Cohen"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag434",
@@ -5877,7 +6332,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "fahad ahmad bishara",
@@ -5889,14 +6344,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag481",
   "doi": "10.1093/ahr/rhag481",
   "title": "Anna Mazanik. Sanitizing Moscow: Waste, Animals, and Urban Health in Late Imperial Russia",
   "authors": [
-   "O Petri"
+   "Olga Petri"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag481",
@@ -5910,7 +6365,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "anna mazanik",
@@ -5924,7 +6379,7 @@
    "Tiergeschichte"
   ],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag486",
@@ -5945,7 +6400,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "christopher j bonura a prophecy of empire",
@@ -5959,7 +6414,7 @@
    "Globalgeschichte"
   ],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag341",
@@ -5980,7 +6435,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "marvin t chiles",
@@ -5992,7 +6447,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag389",
@@ -6014,7 +6469,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 3,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "is this fascism",
@@ -6026,7 +6481,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag483",
@@ -6047,7 +6502,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "bethan fisk",
@@ -6059,7 +6514,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag420",
@@ -6080,7 +6535,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "cristina florea",
@@ -6092,7 +6547,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag554",
@@ -6113,7 +6568,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "giusto traina",
@@ -6125,14 +6580,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag526",
   "doi": "10.1093/ahr/rhag526",
   "title": "Moudhy Al-Rashid. Between Two Rivers: Ancient Mesopotamia and the Birth of History",
   "authors": [
-   "Tonia Sharlach"
+   "Tonia M. Sharlach"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag526",
@@ -6146,7 +6601,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "moudhy al rashid",
@@ -6158,7 +6613,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag451",
@@ -6179,7 +6634,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "mila burns",
@@ -6191,7 +6646,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag369",
@@ -6212,7 +6667,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "ruby oram",
@@ -6224,7 +6679,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag351",
@@ -6245,7 +6700,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 3,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "justin randolph",
@@ -6257,7 +6712,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag334",
@@ -6266,7 +6721,7 @@
   "authors": [
    "Benjamin Lindquist"
   ],
-  "abstract": "Abstract This article reconstructs the role of blind programmers and consumers in developing early talking computers, the forerunners of the digital voices behind conversational agents like ChatGPT and Siri. While talking computers are a luxury for nondisabled users, for the disabled community, computer speech provides a crucial conduit for information. Drawing on private archives, internal memos, scientific reports, interviews, and media coverage, this article charts the connections between three computer programmers (Jerome Jackson, Richard Gagnon, and Michael Lichstein) and one particularly prominent blind technologist, advocate, and consumer: Stevie Wonder. Despite the significance of their work in assistive technology, blind programmers and Black workers in the computing industry receive scant scholarly attention. Yet the intertwined lives and contributions of these men (and others like them) reshaped human-computer interaction by moving synthetic speech out of research labs and into practical products—first into screen readers and portable vocal prosthetics, and finally into today’s talking chatbots.",
+  "abstract": "This article reconstructs the role of blind programmers and consumers in developing early talking computers, the forerunners of the digital voices behind conversational agents like ChatGPT and Siri. While talking computers are a luxury for nondisabled users, for the disabled community, computer speech provides a crucial conduit for information. Drawing on private archives, internal memos, scientific reports, interviews, and media coverage, this article charts the connections between three computer programmers (Jerome Jackson, Richard Gagnon, and Michael Lichstein) and one particularly prominent blind technologist, advocate, and consumer: Stevie Wonder. Despite the significance of their work in assistive technology, blind programmers and Black workers in the computing industry receive scant scholarly attention. Yet the intertwined lives and contributions of these men (and others like them) reshaped human-computer interaction by moving synthetic speech out of research labs and into practical products—first into screen readers and portable vocal prosthetics, and finally into today’s talking chatbots.",
   "url": "https://doi.org/10.1093/ahr/rhag334",
   "oa_url": "",
   "oa": false,
@@ -6278,7 +6733,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 29,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "",
   "rezension": false,
   "buch": "",
@@ -6292,14 +6747,14 @@
    "Digitale Geschichte"
   ],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag544",
   "doi": "10.1093/ahr/rhag544",
   "title": "Swapna Kona Nayudu. The Nehru Years: An International History of Indian Non-Alignment",
   "authors": [
-   "Eric D Pullin"
+   "Eric D. Pullin"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag544",
@@ -6313,7 +6768,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 3,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "swapna kona nayudu",
@@ -6325,7 +6780,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag427",
@@ -6346,7 +6801,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "khumisho moguerane",
@@ -6358,14 +6813,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag418",
   "doi": "10.1093/ahr/rhag418",
   "title": "R. Joseph Parrott. Dream the Size of Freedom: How African Liberation Mobilized New Left Internationalism",
   "authors": [
-   "Ryan M Irwin"
+   "Ryan Irwin"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag418",
@@ -6379,7 +6834,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "r joseph parrott",
@@ -6391,14 +6846,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag402",
   "doi": "10.1093/ahr/rhag402",
   "title": "Eve MacDonald. Carthage: A New History",
   "authors": [
-   "Mark W Graham"
+   "Mark W. Graham"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag402",
@@ -6412,7 +6867,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "eve macdonald",
@@ -6424,7 +6879,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag495",
@@ -6433,10 +6888,10 @@
   "authors": [
    "Miloš Jovanović"
   ],
-  "abstract": "Abstract This paper examines how place making activities of refugees and squatters shaped Belgrade and Sofia in the aftermath of World War I. In the Yugoslav capital, the squatter neighborhood of the Jatagan-mala emerged as an important site of local organizing, socially engaged art, and Communist activity during the period of royal dictatorship. In Bulgaria, refugee neighborhoods ballooned on the outskirts of the city after 1919. Newly arrived people constructed memoryscapes of the places they left behind and began to see themselves as politically independent actors. In both cases, refugees and squatters developed their subjectivity through place-making, the attachment of social and cultural meaning to a geographically bounded territory. As the article argues, their stories demonstrate the importance of intensified territorialization and strong claims to collective identity as responses to displacement following World War I and the collapse of large, multi-ethnic empires.",
+  "abstract": "This paper examines how place making activities of refugees and squatters shaped Belgrade and Sofia in the aftermath of World War I. In the Yugoslav capital, the squatter neighborhood of the Jatagan-mala emerged as an important site of local organizing, socially engaged art, and Communist activity during the period of royal dictatorship. In Bulgaria, refugee neighborhoods ballooned on the outskirts of the city after 1919. Newly arrived people constructed memoryscapes of the places they left behind and began to see themselves as politically independent actors. In both cases, refugees and squatters developed their subjectivity through place-making, the attachment of social and cultural meaning to a geographically bounded territory. As the article argues, their stories demonstrate the importance of intensified territorialization and strong claims to collective identity as responses to displacement following World War I and the collapse of large, multi-ethnic empires.",
   "url": "https://doi.org/10.1093/ahr/rhag495",
-  "oa_url": "",
-  "oa": false,
+  "oa_url": "https://doi.org/10.1093/ahr/rhag495",
+  "oa": true,
   "published": "2026-12-01",
   "added": "2026-12-10",
   "journal": "American Historical Review",
@@ -6445,7 +6900,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 20,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "",
   "rezension": false,
   "buch": "",
@@ -6457,7 +6912,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag452",
@@ -6478,7 +6933,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "ryan burns kirk discipline and roman catholicism in",
@@ -6490,7 +6945,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag498",
@@ -6499,7 +6954,7 @@
   "authors": [
    "Ayşe Parla"
   ],
-  "abstract": "Abstract This essay follows Hagop Mıntzuri on his peregrinations through Bolis/Istanbul from the late Ottoman period into the Turkish Republic, honoring his self-fashioning as a meticulous chronicler of the city’s urban landscape while reckoning with the possibility of continuing to walk after individual and collective mobility have been violently ruptured in the aftermath of the Armenian Genocide. The essay’s conceptual anchor is a phrase Mıntzuri uses: “my measured steps.” While the phrase literally describes his way of moving through the city, I suggest that it also names a discipline of survival, a linguistic calibration and restraint. The essay also asks what happens when palpable absences begin to recede, when loss no longer registers as loss but settles into the natural order of things. Will the pages that already hover between presence and erasure be read in ways that resist the pull of foreclosure, or will the unspeakable become also the unthought?",
+  "abstract": "This essay follows Hagop Mıntzuri on his peregrinations through Bolis/Istanbul from the late Ottoman period into the Turkish Republic, honoring his self-fashioning as a meticulous chronicler of the city’s urban landscape while reckoning with the possibility of continuing to walk after individual and collective mobility have been violently ruptured in the aftermath of the Armenian Genocide. The essay’s conceptual anchor is a phrase Mıntzuri uses: “my measured steps.” While the phrase literally describes his way of moving through the city, I suggest that it also names a discipline of survival, a linguistic calibration and restraint. The essay also asks what happens when palpable absences begin to recede, when loss no longer registers as loss but settles into the natural order of things. Will the pages that already hover between presence and erasure be read in ways that resist the pull of foreclosure, or will the unspeakable become also the unthought?",
   "url": "https://doi.org/10.1093/ahr/rhag498",
   "oa_url": "",
   "oa": false,
@@ -6511,7 +6966,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 16,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "",
   "rezension": false,
   "buch": "",
@@ -6525,7 +6980,7 @@
    "Umweltgeschichte"
   ],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag537",
@@ -6546,7 +7001,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "thomas stock",
@@ -6558,7 +7013,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag493",
@@ -6579,7 +7034,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "ximena a gómez",
@@ -6591,14 +7046,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag401",
   "doi": "10.1093/ahr/rhag401",
   "title": "Bénédicte Sère. Inventing the Church: The Pull of the Past in Ecclesial Politics",
   "authors": [
-   "Christopher M Bellitto"
+   "Christopher M. Bellitto"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag401",
@@ -6612,7 +7067,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "bénédicte sère",
@@ -6624,14 +7079,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag374",
   "doi": "10.1093/ahr/rhag374",
   "title": "Johnny Smith and Randy Roberts. The Fight of His Life: Joe Louis’s Battle for Freedom During World War II",
   "authors": [
-   "Sarah L Trembanis"
+   "Sarah L. Trembanis"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag374",
@@ -6645,7 +7100,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "johnny smith and randy roberts",
@@ -6657,7 +7112,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag378",
@@ -6678,7 +7133,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "amanda laury kleintop",
@@ -6690,7 +7145,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag383",
@@ -6711,7 +7166,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "patrick mulford oconnor the political reconstruction of american",
@@ -6723,7 +7178,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag457",
@@ -6744,7 +7199,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "thuy linh nguyen vietnams coal frontier",
@@ -6758,7 +7213,7 @@
    "Umweltgeschichte"
   ],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag385",
@@ -6779,7 +7234,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "john craig hammond",
@@ -6791,7 +7246,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag400",
@@ -6812,7 +7267,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "michael jabara carley stalins great game",
@@ -6824,14 +7279,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag431",
   "doi": "10.1093/ahr/rhag431",
   "title": "Jim Harris. Children’s Health and Urban Ecology in England, 1885–1919",
   "authors": [
-   "Bernard Harris"
+   "Bernard J. Harris"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag431",
@@ -6845,7 +7300,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "jim harris childrens health and urban ecology in",
@@ -6859,7 +7314,7 @@
    "Umweltgeschichte"
   ],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag553",
@@ -6880,7 +7335,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "patricia seed",
@@ -6892,14 +7347,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag488",
   "doi": "10.1093/ahr/rhag488",
   "title": "John Samuel Harpham. The Intellectual Origins of American Slavery: English Ideas in the Early Modern Atlantic World",
   "authors": [
-   "Nicholas P Wood"
+   "Nicholas Wood"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag488",
@@ -6913,7 +7368,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "john samuel harpham",
@@ -6925,7 +7380,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag407",
@@ -6946,7 +7401,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 3,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "enrique c ochoa méxico between feast and famine",
@@ -6960,7 +7415,7 @@
    "Umweltgeschichte"
   ],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag373",
@@ -6981,7 +7436,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "michael r glass",
@@ -6993,16 +7448,16 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag336",
   "doi": "10.1093/ahr/rhag336",
   "title": "Killing a Chinese Joke Menu",
   "authors": [
-   "Michelle T King"
+   "Michelle T. King"
   ],
-  "abstract": "Abstract This essay critically examines the provenance and historical context of a 1990s Chinese joke menu from the Harley Spiller Menu Collection held at the University of Toronto Scarborough Library. By analyzing the linguistic, culinary, and sexual elements driving the purported humor of the joke menu, the author seeks to kill the joke and underscore the need for new Asian American voices and perspectives in popular humor culture.",
+  "abstract": "This essay critically examines the provenance and historical context of a 1990s Chinese joke menu from the Harley Spiller Menu Collection held at the University of Toronto Scarborough Library. By analyzing the linguistic, culinary, and sexual elements driving the purported humor of the joke menu, the author seeks to kill the joke and underscore the need for new Asian American voices and perspectives in popular humor culture.",
   "url": "https://doi.org/10.1093/ahr/rhag336",
   "oa_url": "",
   "oa": false,
@@ -7014,7 +7469,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 12,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "",
   "rezension": false,
   "buch": "",
@@ -7026,7 +7481,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag380",
@@ -7047,7 +7502,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "marshall foletta",
@@ -7059,14 +7514,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag445",
   "doi": "10.1093/ahr/rhag445",
   "title": "Mathieu Caesar. The Uncertain World of Renaissance Geneva and Savoy: Political Life, Factional Conflicts and Religious Turmoil",
   "authors": [
-   "Karen E Spierling"
+   "Karen E. Spierling"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag445",
@@ -7080,7 +7535,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 3,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "mathieu caesar",
@@ -7092,7 +7547,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag513",
@@ -7113,7 +7568,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "mario del pero",
@@ -7125,7 +7580,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag395",
@@ -7146,7 +7601,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "nicole pohl women transnational networks and patriotism in",
@@ -7160,7 +7615,7 @@
    "Globalgeschichte"
   ],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag411",
@@ -7181,7 +7636,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "michael collins",
@@ -7193,14 +7648,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag522",
   "doi": "10.1093/ahr/rhag522",
   "title": "Kenneth J. Andrien. The Spanish Atlantic World, 1492–1825: From Kingdoms to Colonies to Independence",
   "authors": [
-   "Fidel J Tavárez"
+   "Fidel J. Tavárez"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag522",
@@ -7214,7 +7669,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "kenneth j andrien the spanish atlantic world 1492",
@@ -7226,14 +7681,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag368",
   "doi": "10.1093/ahr/rhag368",
   "title": "Stephanie Gray. Restoring America: Historic Preservation and the New Deal",
   "authors": [
-   "William F Stoutamire"
+   "William F. Stoutamire"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag368",
@@ -7247,7 +7702,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "stephanie gray",
@@ -7259,7 +7714,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag415",
@@ -7280,7 +7735,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "brandon bloch",
@@ -7292,14 +7747,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag359",
   "doi": "10.1093/ahr/rhag359",
   "title": "Rod Andrew Jr. The Marines’ Fight for Survival: War, Politics, and Institutional Crisis, 1945–1952",
   "authors": [
-   "Mark R Folse"
+   "Mark Ryland Folse"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag359",
@@ -7313,7 +7768,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "rod andrew jr the marines fight for survival",
@@ -7325,12 +7780,12 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag541",
   "doi": "10.1093/ahr/rhag541",
-  "title": "R. Kent Guy . Three Impeachments: Guo Xiu and the Kangxi Court",
+  "title": "R. Kent Guy. Three Impeachments: Guo Xiu and the Kangxi Court",
   "authors": [
    "David C Porter"
   ],
@@ -7346,7 +7801,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 3,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "r kent guy",
@@ -7358,7 +7813,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag501",
@@ -7367,7 +7822,7 @@
   "authors": [
    "Danna Agmon"
   ],
-  "abstract": "Abstract This essay, a part of the AHR’s #AHRSyllabus project, discusses the use of THOMAS, a mnemonic created to provide students with a clear way to approach their reading and identify where that reading fits into the broader scholarly field. Originally developed for graduate students in history, Agmon discusses how use of THOMAS has expanded and can be adapted to encourage and aid student development and engagement.",
+  "abstract": "This essay, a part of the AHR’s #AHRSyllabus project, discusses the use of THOMAS, a mnemonic created to provide students with a clear way to approach their reading and identify where that reading fits into the broader scholarly field. Originally developed for graduate students in history, Agmon discusses how use of THOMAS has expanded and can be adapted to encourage and aid student development and engagement.",
   "url": "https://doi.org/10.1093/ahr/rhag501",
   "oa_url": "",
   "oa": false,
@@ -7379,7 +7834,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 5,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "",
   "rezension": false,
   "buch": "",
@@ -7391,7 +7846,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag440",
@@ -7412,7 +7867,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "stefan k stantchev venice the ottomans and the",
@@ -7424,7 +7879,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag542",
@@ -7445,7 +7900,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "midori ogasawara",
@@ -7457,7 +7912,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag371",
@@ -7478,7 +7933,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "emilie connolly",
@@ -7490,7 +7945,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag510",
@@ -7511,7 +7966,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "omar youssef cheta",
@@ -7523,7 +7978,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag528",
@@ -7544,7 +7999,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "john latham sprinkle the north caucasian kingdom of",
@@ -7556,7 +8011,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag508",
@@ -7577,7 +8032,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "lorraine grimes single mothers in twentieth century ireland",
@@ -7589,7 +8044,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag485",
@@ -7610,7 +8065,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 3,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "gillian mathys fractured pasts in lake kivus borderlands",
@@ -7622,7 +8077,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag384",
@@ -7643,7 +8098,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "david commins",
@@ -7655,14 +8110,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag409",
   "doi": "10.1093/ahr/rhag409",
   "title": "Mariano Bonialian. Transpacific Peru, 1570–1613: Connections with Mexico, the Philippines, and China",
   "authors": [
-   "Margarita Suárez"
+   "Margarita Suarez"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag409",
@@ -7676,7 +8131,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "mariano bonialian transpacific peru 1570 1613",
@@ -7688,14 +8143,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag355",
   "doi": "10.1093/ahr/rhag355",
   "title": "Calvin Schermerhorn. The Plunder of Black America: How the Racial Wealth Gap Was Made",
   "authors": [
-   "Dennis Halpin"
+   "Dennis Patrick Halpin"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag355",
@@ -7709,7 +8164,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "calvin schermerhorn",
@@ -7721,7 +8176,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag462",
@@ -7742,7 +8197,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "adam laurence rovner",
@@ -7754,14 +8209,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag363",
   "doi": "10.1093/ahr/rhag363",
   "title": "Carin Peller-Semmens. Unreconstructed: Slavery and Emancipation on Louisiana’s Red River, 1820–1880",
   "authors": [
-   "John M Sacher"
+   "John M. Sacher"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag363",
@@ -7775,7 +8230,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "carin peller semmens",
@@ -7787,7 +8242,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag474",
@@ -7796,7 +8251,7 @@
   "authors": [
    "Tawny Paul"
   ],
-  "abstract": "Abstract In 2025, the Monuments exhibition at MOCA’s Geffen Contemporary and the Brick in Los Angeles placed decommissioned Confederate statues in dialogue with contemporary art, offering historians a novel case study in the afterlives of controversial monuments. This article explores how artistic responses to the post-Civil War can help us as historians to think about questions of statue removal, memorial destruction, and commemoration more broadly. It reflects on how the exhibition used juxtaposition and decontextualization to explore materiality, iconography, and the emotional register of monuments in ways textual history cannot easily capture. While historical context remains essential to understanding Confederate monuments’ role in American culture, Monuments demonstrates the value of feeling and direct encounter as complements to argument-based debates over removal. The article situates the exhibition within a longer tradition of artist intervention in museums, and considers the benefits of artistic approaches to the past.",
+  "abstract": "In 2025, the Monuments exhibition at MOCA’s Geffen Contemporary and the Brick in Los Angeles placed decommissioned Confederate statues in dialogue with contemporary art, offering historians a novel case study in the afterlives of controversial monuments. This article explores how artistic responses to the post-Civil War can help us as historians to think about questions of statue removal, memorial destruction, and commemoration more broadly. It reflects on how the exhibition used juxtaposition and decontextualization to explore materiality, iconography, and the emotional register of monuments in ways textual history cannot easily capture. While historical context remains essential to understanding Confederate monuments’ role in American culture, Monuments demonstrates the value of feeling and direct encounter as complements to argument-based debates over removal. The article situates the exhibition within a longer tradition of artist intervention in museums, and considers the benefits of artistic approaches to the past.",
   "url": "https://doi.org/10.1093/ahr/rhag474",
   "oa_url": "",
   "oa": false,
@@ -7808,7 +8263,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 16,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "",
   "rezension": false,
   "buch": "",
@@ -7820,7 +8275,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag425",
@@ -7841,7 +8296,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "leslie james",
@@ -7853,7 +8308,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag361",
@@ -7874,7 +8329,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "caitlin reed wiesner",
@@ -7886,7 +8341,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag358",
@@ -7907,7 +8362,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "grant h golub",
@@ -7919,7 +8374,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag410",
@@ -7940,7 +8395,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "john marriott",
@@ -7952,7 +8407,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag429",
@@ -7973,7 +8428,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "betto van waarden politicians and mass media in",
@@ -7985,7 +8440,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag439",
@@ -8006,7 +8461,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 3,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "rachel midura",
@@ -8018,7 +8473,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag499",
@@ -8027,10 +8482,10 @@
   "authors": [
    "Milena B. Methodieva"
   ],
-  "abstract": "Abstract The article explores the relationship between mobility and intellectual history in the 1920s-30s by tracing the trajectory of a book commonly known in several languages as In the Country of the White Liliesthat depicts a utopian vision of Finland as an example of successful social transformation. The book is treated as a migrating text—a text that moved across languages, borders, political regimes, and sociocultural contexts, while its contents and meaning changed as a result of the intervention of translators who projected on it their own visions about society. Alongside it traces the entangled life-stories of its author, a Russian priest and intellectual Grigorii Petrov; his Bulgarian friend and translator Dinyo Bozhkov, and Ali Haydar Taner, a Turk originally from Bulgaria, who translated the book into Turkish. The article invites readers to think of overlapping layers of mobility that included the physical mobility of author and translators, whose lives coincided with the turbulent period marked by the end of empire, war, and revolution, as well as the mobility of the text itself which moved into various languages and countries.",
+  "abstract": "The article explores the relationship between mobility and intellectual history in the 1920s-30s by tracing the trajectory of a book commonly known in several languages as In the Country of the White Liliesthat depicts a utopian vision of Finland as an example of successful social transformation. The book is treated as a migrating text—a text that moved across languages, borders, political regimes, and sociocultural contexts, while its contents and meaning changed as a result of the intervention of translators who projected on it their own visions about society. Alongside it traces the entangled life-stories of its author, a Russian priest and intellectual Grigorii Petrov; his Bulgarian friend and translator Dinyo Bozhkov, and Ali Haydar Taner, a Turk originally from Bulgaria, who translated the book into Turkish. The article invites readers to think of overlapping layers of mobility that included the physical mobility of author and translators, whose lives coincided with the turbulent period marked by the end of empire, war, and revolution, as well as the mobility of the text itself which moved into various languages and countries.",
   "url": "https://doi.org/10.1093/ahr/rhag499",
-  "oa_url": "",
-  "oa": false,
+  "oa_url": "https://doi.org/10.1093/ahr/rhag499",
+  "oa": true,
   "published": "2026-12-01",
   "added": "2026-12-10",
   "journal": "American Historical Review",
@@ -8039,7 +8494,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 17,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "",
   "rezension": false,
   "buch": "",
@@ -8053,7 +8508,7 @@
    "Globalgeschichte"
   ],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag347",
@@ -8074,7 +8529,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "allan j lichtman",
@@ -8086,7 +8541,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag343",
@@ -8107,7 +8562,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "alec zuercher reichardt",
@@ -8119,7 +8574,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag479",
@@ -8140,7 +8595,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "hsiang fu huang",
@@ -8152,7 +8607,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag487",
@@ -8173,7 +8628,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "connal parr",
@@ -8185,7 +8640,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag423",
@@ -8206,7 +8661,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 3,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "laura hobson faure who will rescue us the",
@@ -8218,7 +8673,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag354",
@@ -8239,7 +8694,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "jennifer banning tomás",
@@ -8251,7 +8706,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag391",
@@ -8272,7 +8727,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "jacob daniels",
@@ -8284,7 +8739,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag443",
@@ -8305,7 +8760,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "carollee bengelsdorf",
@@ -8317,7 +8772,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag366",
@@ -8338,7 +8793,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "marc james carpenter",
@@ -8350,14 +8805,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag404",
   "doi": "10.1093/ahr/rhag404",
   "title": "Ciaran O’Neill. Power and Powerlessness in Union Ireland: Life in a Palliative State",
   "authors": [
-   "Jay Roszman"
+   "Jay R. Roszman"
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag404",
@@ -8371,7 +8826,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "ciaran oneill",
@@ -8383,7 +8838,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1093/ahr/rhag517",
@@ -8404,7 +8859,7 @@
   "thema": "Globalgeschichte",
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "kurz ohne Abstract",
   "rezension": true,
   "buch": "andrew dilley",
@@ -8416,7 +8871,7 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
  },
  {
   "id": "10.1017/s1479591426101053",
@@ -9995,6 +10450,43 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
+  "quelle": "openalex"
+ },
+ {
+  "id": "10.1177/16118944261489918",
+  "doi": "10.1177/16118944261489918",
+  "title": "European History in China. Edited by Marc Andre Matten, with contributions by Xin Fan, Lu Ye, Ning Zhang, Gong Zhang and Marc Andre Matten",
+  "authors": [
+   "Marc André Matten"
+  ],
+  "abstract": "Introduction by the editor The Chinese reception of European history began in the wake of the First and Second Opium Wars at the end of the Qing Dynasty . In 1844, the scholar-official Wei Yuan 魏源 compiled his Illustrated Treatise on the Maritime Kingdoms 海國圖志 thatbased on missionary writingsprovided a first glimpse into the history of foreign countries. At the same time, members of society's upper echelon went abroad to search for inspirations for modernization. The earliest example of a scholar encountering Western modernity with his own eyes was Wang Tao (王韜; 1828-1897), a reformer and newspaper editor. After having spent several years in Europe, he returned to Hong Kong in 1870, where he wrote two influential books: A Brief Introduction to France 法國志略 and Report on the Franco-Prussian War 普法戰紀. Both books presented the progress of the European nations and initiated a rethinking of the worldview in China. Numerous monographs on other nation-states such as Japan, Prussia, France and Russia followed suit on the Chinese book market. The depiction of how these states had become great powers and were now turning to other world regions for colonial conquest generated a broad and widespread interest in the history of other countries. In the decades after the Sino-Japanese War of 1894-95, more and more knowledge became available as Chinese male and female students went to Europe, the United States, Japan and later the Soviet Union to attend universities and conduct research (see …",
+  "url": "https://doi.org/10.1177/16118944261489918",
+  "oa_url": "https://journals.sagepub.com/doi/pdf/10.1177/16118944261489918",
+  "oa": true,
+  "published": "2026-11-01",
+  "added": "2026-12-11",
+  "journal": "Themensuche",
+  "bereich": "fach",
+  "prioritaet": "filter",
+  "thema": "Theorie und Lehre",
+  "hinweis": "Themensuche \"history education\" \"higher education\", erschienen in Journal of Modern European History",
+  "seiten": 21,
+  "sprache": "en",
+  "rez_grund": "",
+  "rezension": false,
+  "buch": "",
+  "buchtitel": "",
+  "kategorie": "Japanische Geschichte",
+  "band": "24",
+  "heft": "4",
+  "seite": "465",
+  "hervorheben": false,
+  "themen": [
+   "Globalgeschichte"
+  ],
+  "treffer": [
+   "japan*"
+  ],
   "quelle": "openalex"
  },
  {
