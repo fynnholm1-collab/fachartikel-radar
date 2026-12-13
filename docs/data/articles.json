@@ -2445,10 +2445,10 @@
   "authors": [
    "Dario Miccoli"
   ],
-  "abstract": "",
+  "abstract": "recensione al volume Mostafa Hussein. Hebrew Orientalism: Jewish Engagement with Arabo-Islamic Culture in Late Ottoman and British Palestine. Princeton University Press, 2025",
   "url": "https://doi.org/10.1093/ahr/rhag514",
-  "oa_url": "",
-  "oa": false,
+  "oa_url": "https://hdl.handle.net/10278/5131308",
+  "oa": true,
   "published": "2026-12-01",
   "added": "2026-12-10",
   "journal": "American Historical Review",
@@ -2458,10 +2458,10 @@
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
   "sprache": "en",
-  "rez_grund": "kurz ohne Abstract",
-  "rezension": true,
-  "buch": "mostafa hussein",
-  "buchtitel": "Mostafa Hussein",
+  "rez_grund": "",
+  "rezension": false,
+  "buch": "",
+  "buchtitel": "",
   "kategorie": "Globalgeschichte",
   "band": "131",
   "heft": "4",
@@ -6675,7 +6675,7 @@
   "authors": [
    "Carsten Hjort Lange"
   ],
-  "abstract": "",
+  "abstract": "This twelve-chapter volume, The Roman World War: From the Ides of March to Cleopatra’s Suicide, targets a general audience. Giusto Traina offers a narrative account of the period based almost exclusively on ancient sources. Translated from the French La guerre mondiale des Romains (2022), the book recasts the age of civil war as a global conflict that drew millions of non-Romans across Europe, Asia, and North Africa into its orbit. At the outset, one may ask whether such a format can sustain such radical reinterpretations of Late Republican history. At its most basic, the author argues that the events of the Late Republic should not be classified as civil war(s) because of their global scope. Yet the fact that the conflict encompassed the empire, and at times extended beyond it, is hardly surprising. Labeling it a “world war” is not only anachronistic (as acknowledged by the author) but also misleading (x). A clear distinction must be drawn between non-Romans inside and outside the empire, as well as between internal and foreign wars. A more persuasive model is offered by García Domínguez et al.’s, Connected Histories of the Roman Civil Wars (88–30 BCE) (2024), which examines the broader Mediterranean impact beyond Italy and Rome (see also Johannes Wienand et al., Ancient Cultures of Civil War [2027]).",
   "url": "https://doi.org/10.1093/ahr/rhag554",
   "oa_url": "",
   "oa": false,
@@ -6688,16 +6688,18 @@
   "hinweis": "setzt oft die Richtung für das Feld",
   "seiten": 2,
   "sprache": "en",
-  "rez_grund": "kurz ohne Abstract",
-  "rezension": true,
-  "buch": "giusto traina",
-  "buchtitel": "Giusto Traina",
+  "rez_grund": "",
+  "rezension": false,
+  "buch": "",
+  "buchtitel": "",
   "kategorie": "Globalgeschichte",
   "band": "131",
   "heft": "4",
   "seite": "1843",
   "hervorheben": false,
-  "themen": [],
+  "themen": [
+   "Globalgeschichte"
+  ],
   "treffer": [],
   "quelle": "openalex",
   "katalog": {
@@ -8596,7 +8598,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "openalex"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Calvin Schermerhorn",
+   "buchtitel": "Calvin Schermerhorn",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Calvin+Schermerhorn&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag462",
@@ -8629,7 +8638,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "openalex"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Adam Laurence Rovner",
+   "buchtitel": "Adam Laurence Rovner",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Adam+Laurence+Rovner&type=allfields",
+   "status": "unsicher"
+  }
  },
  {
   "id": "10.1093/ahr/rhag363",
@@ -8662,7 +8678,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "openalex"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Carin Peller-Semmens",
+   "buchtitel": "Carin Peller-Semmens",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Carin+Peller-Semmens&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag474",
@@ -8728,7 +8751,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "openalex"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Leslie James",
+   "buchtitel": "Leslie James",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Leslie+James&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag361",
@@ -8761,7 +8791,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "openalex"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Caitlin Reed Wiesner",
+   "buchtitel": "Caitlin Reed Wiesner",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Caitlin+Reed+Wiesner&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag358",
@@ -8794,7 +8831,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "openalex"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Grant H. Golub",
+   "buchtitel": "Grant H. Golub",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Grant+H.+Golub&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag410",
@@ -8827,7 +8871,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "openalex"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "John Marriott",
+   "buchtitel": "John Marriott",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=John+Marriott&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag429",
@@ -8860,7 +8911,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "openalex"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Betto van Waarden. Politicians and Mass Media in the Age of Empire",
+   "buchtitel": "Betto van Waarden. Politicians and Mass Media in the Age of Empire",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Betto+van+Waarden.+Politicians+and+Mass+Media+in+the+Age+of+Empire&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag439",
@@ -8893,7 +8951,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "openalex"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Rachel Midura",
+   "buchtitel": "Rachel Midura",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Rachel+Midura&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag499",
@@ -8961,7 +9026,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "openalex"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Allan J. Lichtman",
+   "buchtitel": "Allan J. Lichtman",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Allan+J.+Lichtman&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag343",
@@ -8994,7 +9066,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "openalex"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Alec Zuercher Reichardt",
+   "buchtitel": "Alec Zuercher Reichardt",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Alec+Zuercher+Reichardt&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag479",
@@ -9027,7 +9106,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "openalex"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Hsiang-Fu Huang",
+   "buchtitel": "Hsiang-Fu Huang",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Hsiang-Fu+Huang&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag487",
@@ -9060,7 +9146,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "openalex"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Connal Parr",
+   "buchtitel": "Connal Parr",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Connal+Parr&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag423",
@@ -9093,7 +9186,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "openalex"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Laura Hobson Faure. Who Will Rescue Us? The Story of the Jewish",
+   "buchtitel": "Laura Hobson Faure. Who Will Rescue Us? The Story of the Jewish",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Laura+Hobson+Faure.+Who+Will+Rescue+Us%3F+The+Story+of+the+Jewish&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag354",
@@ -9126,7 +9226,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "openalex"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Jennifer Banning Tomás",
+   "buchtitel": "Jennifer Banning Tomás",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Jennifer+Banning+Tom%C3%A1s&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag391",
@@ -9159,7 +9266,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "openalex"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Jacob Daniels",
+   "buchtitel": "Jacob Daniels",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Jacob+Daniels&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag443",
@@ -9192,7 +9306,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "openalex"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Carollee Bengelsdorf",
+   "buchtitel": "Carollee Bengelsdorf",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Carollee+Bengelsdorf&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag366",
@@ -9225,7 +9346,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "openalex"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Marc James Carpenter",
+   "buchtitel": "Marc James Carpenter",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Marc+James+Carpenter&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag404",
@@ -9258,7 +9386,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "openalex"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Ciaran ONeill",
+   "buchtitel": "Ciaran ONeill",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Ciaran+ONeill&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1093/ahr/rhag517",
@@ -9291,7 +9426,14 @@
   "hervorheben": false,
   "themen": [],
   "treffer": [],
-  "quelle": "openalex"
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "Andrew Dilley",
+   "buchtitel": "Andrew Dilley",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=Andrew+Dilley&type=allfields",
+   "status": "wahrscheinlich"
+  }
  },
  {
   "id": "10.1017/s1479591426101053",
