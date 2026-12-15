@@ -790,6 +790,49 @@
   }
  },
  {
+  "id": "10.1080/18752160.2026.2761809",
+  "doi": "10.1080/18752160.2026.2761809",
+  "title": "The Islands and the Stars: A History of Japan’s Space Programs",
+  "authors": [
+   "Kajiki Shin'ya"
+  ],
+  "abstract": "",
+  "url": "https://doi.org/10.1080/18752160.2026.2761809",
+  "oa_url": "",
+  "oa": false,
+  "published": "2026-12-14",
+  "added": "2026-12-15",
+  "journal": "East Asian Science, Technology and Society",
+  "bereich": "rand",
+  "prioritaet": "filter",
+  "thema": "Japan",
+  "hinweis": "",
+  "seiten": 4,
+  "sprache": "en",
+  "rez_grund": "kurz ohne Abstract",
+  "rezension": true,
+  "buch": "the islands and the stars",
+  "buchtitel": "The Islands and the Stars: A History of Japans Space Programs",
+  "kategorie": "Japanische Geschichte",
+  "band": "",
+  "heft": "",
+  "seite": "1",
+  "hervorheben": false,
+  "themen": [],
+  "treffer": [
+   "japan*",
+   "Geschichte"
+  ],
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "",
+   "suche": "The Islands and the Stars: A History of Japans Space Programs",
+   "buchtitel": "The Islands and the Stars: A History of Japans Space Programs",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=The+Islands+and+the+Stars%3A+A+History+of+Japans+Space+Programs&type=allfields",
+   "status": "wahrscheinlich"
+  }
+ },
+ {
   "id": "10.1093/pastj/gtag036",
   "doi": "10.1093/pastj/gtag036",
   "title": "Jewish–Muslim marketplace confrontations, the 1934 anti-Jewish riots, and the right to the city in colonial Constantine",
@@ -798,7 +841,7 @@
   ],
   "abstract": "In the colonial Algerian city of Constantine during the inter-war period, Muslims and Jews interacted daily in open-air markets and retail stores. The two groups experienced poverty and shared a common language and cultural tastes. Yet Jews, as French citizens, had access to state welfare and more stable incomes, while Muslims remained disenfranchised and confined to precarious work. These ethno-class inequalities fuelled recurrent marketplace confrontations over access to staple goods. This article argues that such violence was not incidental but structurally embedded in Jewish–Muslim consumer relations. It thus sheds light on a broader colonial dynamic in which unequal access to consumption shaped social conflict between indigenous populations and ‘middleman’ colonial minorities. In Constantine, consumer tensions helped create the conditions for the deadly anti-Jewish riots of 1934 and, once violence erupted, made Jewish stores and commerce targets of pillage and boycott. The boycott was short-lived. By year’s end, commercial exchanges between Muslims and Jews had resumed, along with the routine marketplace confrontations that accompanied them. Despite heightened fear and resentment, the structures of colonialism and capitalism kept the two groups spatially and socially entangled, bound by mutual dependence even as violence endured.",
   "url": "https://doi.org/10.1093/pastj/gtag036",
-  "oa_url": "https://doi.org/10.1093/pastj/gtag036",
+  "oa_url": "https://academic.oup.com/past/advance-article-pdf/doi/10.1093/pastj/gtag036/74904741/gtag036.pdf",
   "oa": true,
   "published": "2026-12-13",
   "added": "2026-12-14",
