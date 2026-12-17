@@ -790,6 +790,51 @@
   }
  },
  {
+  "id": "10.1017/s1479591426101119",
+  "doi": "10.1017/s1479591426101119",
+  "title": "Japanese-Russian Transnational Comparison: Literary Circulation and Formation of Knowledge Edited by Olga V. Solovieva . Routledge, 2026, 222 pages. Hardback, £171.99 GBP, ISBN: 978-1032547220. Ebook, ISBN: 978-1003426356.",
+  "authors": [
+   "Peter Chai"
+  ],
+  "abstract": "",
+  "url": "https://doi.org/10.1017/s1479591426101119",
+  "oa_url": "",
+  "oa": false,
+  "published": "2026-12-16",
+  "added": "2026-12-17",
+  "journal": "International Journal of Asian Studies",
+  "bereich": "rand",
+  "prioritaet": "filter",
+  "thema": "Japan",
+  "hinweis": "",
+  "seiten": 4,
+  "sprache": "en",
+  "rez_grund": "Titelmuster",
+  "rezension": true,
+  "buch": "japanese russian transnational comparison",
+  "buchtitel": "Japanese-Russian Transnational Comparison: Literary Circulation and Formation of Knowledge",
+  "kategorie": "Japan allgemein",
+  "band": "",
+  "heft": "",
+  "seite": "1",
+  "hervorheben": false,
+  "themen": [
+   "Globalgeschichte"
+  ],
+  "treffer": [
+   "japan*",
+   "Globalgeschichte"
+  ],
+  "quelle": "openalex",
+  "katalog": {
+   "isbn": "9781032547220",
+   "suche": "9781032547220",
+   "buchtitel": "Japanese-Russian Transnational Comparison: Literary Circulation and Formation of Knowledge",
+   "link": "https://rds-tue.ibs-bw.de/opac/RDSIndex/Search?lookfor=9781032547220&type=allfields",
+   "status": "im_verbund"
+  }
+ },
+ {
   "id": "10.1111/hith.70051",
   "doi": "10.1111/hith.70051",
   "title": "AGAINST INDECISION",
@@ -798,7 +843,7 @@
   ],
   "abstract": "The historian has to believe that history has a purpose, particularly in the times that we live in, times where not only truth but people's lives and dignity are under assault from authoritarian states. Amid the continuing of newer forms of imperialism, it would not be too dramatic to think, along with Walter Benjamin, that “the only writer of history with the gift of setting alight the sparks of hope in the past, is the one who is convinced of this: that not even the dead will be safe from the enemy, if he is victorious.” For historians writing in the postcolony or, indeed, in states imperiled by creeping authoritarianism, to frame their work in indecision, uncertainty, and impossibility serves little purpose. As a theoretical stance that a generation ago militated against the grand narrative and teleological certainties, it served a purpose. It warned against the hubris of the historian as judge, arbiter, and signpost of justice, what Judge calls “ Homo historicus.” However, to move from that to resignation and abdication, “to come to terms with the failure of narrative and history,” is to give up too much.",
   "url": "https://doi.org/10.1111/hith.70051",
-  "oa_url": "https://doi.org/10.1111/hith.70051",
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/hith.70051",
   "oa": true,
   "published": "2026-12-15",
   "added": "2026-12-16",
@@ -821,6 +866,44 @@
   "themen": [],
   "treffer": [],
   "quelle": "openalex"
+ },
+ {
+  "id": "10.1163/15685209-12341685",
+  "doi": "10.1163/15685209-12341685",
+  "title": "Koryŏ’s Warhorses for Yuan China: the Korean Horse Economy on T’amna Island",
+  "authors": [
+   "Meret L. Bittmann"
+  ],
+  "abstract": "Abstract This article focuses on the horse trade between Yuan China (1271–1368 CE ) and late Koryŏ Korea (918–1392 CE ). It seeks to illustrate the challenges of sustaining an empire through the lens of environmental history by showing how horse breeding and the natural factors it required were crucial in overcoming the economic and ecological constraints the Mongols faced. Koryŏ’s incorporation into the Mongol Empire as a vassal state with a functioning horse economy on T’amna (today Jeju Island) furthermore reveals the considerable costs and constraints that shaped the Yuan’s attempted conquest of Japan in 1274 and 1281.",
+  "url": "https://doi.org/10.1163/15685209-12341685",
+  "oa_url": "",
+  "oa": false,
+  "published": "2026-12-14",
+  "added": "2026-12-17",
+  "journal": "Journal of the Economic and Social History of the Orient",
+  "bereich": "rand",
+  "prioritaet": "filter",
+  "thema": "Globalgeschichte",
+  "hinweis": "",
+  "seiten": 30,
+  "sprache": "",
+  "rez_grund": "",
+  "rezension": false,
+  "buch": "",
+  "buchtitel": "",
+  "kategorie": "Japanische Geschichte",
+  "band": "69",
+  "heft": "7",
+  "seite": "951",
+  "hervorheben": false,
+  "themen": [
+   "Umweltgeschichte"
+  ],
+  "treffer": [
+   "japan*",
+   "Umweltgeschichte"
+  ],
+  "quelle": "crossref"
  },
  {
   "id": "10.1080/18752160.2026.2761809",
