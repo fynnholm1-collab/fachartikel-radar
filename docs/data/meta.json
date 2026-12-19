@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-18T09:24+00:00",
+ "stand": "2026-12-19T09:02+00:00",
  "abruf_ab": "2023-01-01",
  "datenstand": 5,
  "neuabrufe": [
@@ -16,17 +16,16 @@
  "posteingang_monate": 6,
  "artikel": 675,
  "backlog": 3338,
- "neu_heute": 3,
+ "neu_heute": 0,
  "verworfen": {
   "kein Open Access (kein Uni-Zugang)": 58,
   "kein Artikel (Editorial, Inhaltsverzeichnis o. Ä.)": 15,
-  "Filter 'japan' nicht erfüllt": 195,
-  "Filter 'japan_und_geschichte_oder_thema' nicht erfüllt": 61,
+  "Filter 'japan' nicht erfüllt": 193,
+  "Filter 'japan_und_geschichte_oder_thema' nicht erfüllt": 59,
   "vor der Edo-Zeit ohne zusätzliches Thema": 1,
   "Sprache ru": 1,
   "Sprache es": 3,
   "Sprache pt": 7,
-  "Sprache sv": 1,
   "Sprache cy": 1
  },
  "reihenfolge": [
@@ -107,7 +106,7 @@
   "Journal of Global History": "7 über OpenAlex",
   "Journal of World History": "0 über OpenAlex",
   "History and Theory": "13 über OpenAlex",
-  "Past & Present": "6 über OpenAlex",
+  "Past & Present": "5 über OpenAlex",
   "Rethinking History": "11 über OpenAlex",
   "Journal of Digital History": "0 über OpenAlex",
   "Current Research in Digital History": "0 über OpenAlex",
@@ -124,7 +123,7 @@
   "Humanimalia": "0 über OpenAlex",
   "Digital Humanities Quarterly": "0 über OpenAlex",
   "Digital Scholarship in the Humanities": "25 über OpenAlex",
-  "Itinerario": "13 über OpenAlex",
+  "Itinerario": "11 über OpenAlex",
   "Journal of the Economic and Social History of the Orient": "7 über OpenAlex",
   "Diplomatic History": "24 über OpenAlex",
   "Journal of Contemporary History": "5 über OpenAlex",
@@ -139,9 +138,9 @@
   "East Asian Science, Technology and Society": "6 über OpenAlex",
   "Journal of Korean Studies": "0 über OpenAlex",
   "Themensuche \"animal history\"": "2 über OpenAlex",
-  "Themensuche \"more-than-human\"": "22 über OpenAlex",
+  "Themensuche \"more-than-human\"": "21 über OpenAlex",
   "Themensuche multispecies": "12 über OpenAlex",
-  "Themensuche \"teaching history\" university": "26 über OpenAlex",
+  "Themensuche \"teaching history\" university": "24 über OpenAlex",
   "Themensuche \"history education\" \"higher education\"": "10 über OpenAlex"
  },
  "katalog": {
