@@ -790,13 +790,46 @@
   }
  },
  {
+  "id": "10.1080/13642529.2026.2780844",
+  "doi": "10.1080/13642529.2026.2780844",
+  "title": "Reconstructing refugeedom: asylum court testimonies as institutional artefacts",
+  "authors": [
+   "Nils Elias Lukacs"
+  ],
+  "abstract": "Asylum court documents remain an underutilised resource in migration research. In the European Union, the rapid increase in asylum applications during the last decade has generated a vast, contested archive of displacement narratives. Focusing on Iraqi asylum cases at the Hamburg Administrative Court (2018–2021), this article examines the methodological potential of these files for the social sciences and humanities. By analysing the structural logic of the court file and the performative nature of testimony, the study reveals how personal memory is translated into bureaucratic evidence. Drawing on the frameworks of ‘refugeedom’ and ‘migrant knowledge’, the article argues that these documents are not transparent records of experience but complex institutional artefacts. It demonstrates how claimants can exercise strategic agency by recalibrating their narratives to meet evidentiary thresholds, while examining the possibilities and limits of legal translation in rendering their suffering legible to the state. Ultimately, the paper proposes a critical methodology for reading legal archives ‘along the grain’, recovering the agency and knowledge of displaced persons while mapping the institutional power that seeks to categorise them.",
+  "url": "https://doi.org/10.1080/13642529.2026.2780844",
+  "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/13642529.2026.2780844?needAccess=true",
+  "oa": true,
+  "published": "2026-12-18",
+  "added": "2026-12-20",
+  "journal": "Rethinking History",
+  "bereich": "fach",
+  "prioritaet": "hoch",
+  "thema": "Theorie und Lehre",
+  "hinweis": "",
+  "seiten": 22,
+  "sprache": "en",
+  "rez_grund": "",
+  "rezension": false,
+  "buch": "",
+  "buchtitel": "",
+  "kategorie": "Theorie und Lehre",
+  "band": "",
+  "heft": "",
+  "seite": "1",
+  "hervorheben": false,
+  "themen": [],
+  "treffer": [],
+  "quelle": "openalex"
+ },
+ {
   "id": "10.1080/10371397.2026.2777166",
   "doi": "10.1080/10371397.2026.2777166",
   "title": "Revolutionary Dropouts: Imagining Social Change by Dropouts of the ‘Digital Native’ Generation",
   "authors": [
    "Christopher Smith"
   ],
-  "abstract": "",
+  "abstract": "This article examines Japanese literature from the turn of the twenty-first century to argue that the figure of the ‘dropout’ in this period was often parlayed into the ‘revolutionary dropout’. Despite dropping out of normative social and economic structures, young people during this time were imagined as having the potential to be a revolutionary class thanks to new information technologies. In Japan, the young people who had mastery of the digital tools and technology driving the new information economy were precisely the ones who could not find jobs during the ‘lost decades’ of zero job growth. Therefore, technologically savvy youth seemed to fit the criteria for a revolutionary class, with the potential for immense material productivity, but also no ownership in the current system. By reading Kibō no kuni no ekusodasu (1998), Higashi no Eden (2009), and Serial experiments Lain (1998) through a Marxist lens, this article suggests fresh ways of reading tech-optimism from this period as reinscribing a new hope for revolution after the failure of the 1960s student movements, this time enabled by new technologies that uniquely empowered young people.",
   "url": "https://doi.org/10.1080/10371397.2026.2777166",
   "oa_url": "",
   "oa": false,
@@ -808,12 +841,12 @@
   "thema": "Japan",
   "hinweis": "",
   "seiten": 22,
-  "sprache": "",
+  "sprache": "en",
   "rez_grund": "",
   "rezension": false,
   "buch": "",
   "buchtitel": "",
-  "kategorie": "Japan allgemein",
+  "kategorie": "Japanische Geschichte",
   "band": "",
   "heft": "",
   "seite": "1",
@@ -822,7 +855,40 @@
    "Digitale Geschichte"
   ],
   "treffer": [],
-  "quelle": "crossref"
+  "quelle": "openalex"
+ },
+ {
+  "id": "10.1080/09555803.2026.2778415",
+  "doi": "10.1080/09555803.2026.2778415",
+  "title": "After the fall: the unmaking of moral authority in Japan",
+  "authors": [
+   "Oliviero Frattolillo"
+  ],
+  "abstract": "Early interpretations of daraku (decadence) in postwar Japan frequently emphasized its association with moral collapse and cultural dislocation, while more recent scholarship has complicated this account through questions of subjectivity, historical continuity, and cultural critique. This article reconsiders decadence as a critical category through which the postwar condition was interpreted and contested, extending its significance beyond that of a descriptive label. Rather than focusing on embodied practices as such, it examines how decadence functioned as a language for engaging with instability in the aftermath of defeat. The disintegration of imperial ideology did more than produce confusion: it unsettled the frameworks through which experience was rendered intelligible, opening a space in which subjectivity had to be rearticulated. Within this context, decadence emerges as a mode of interpretation that captures the coexistence of breakdown and reconfiguration without resolving their tension. Sakaguchi Ango’s writings are central to this analysis. His reflections on desire, corporeality, and illusion intervene in interpretations of the postwar condition, challenging both prewar idealism and postwar efforts at rapid normative stabilization. Decadence is thus approached as a historically situated interpretive framework through which the rupture of 1945 could be related to the problem of postwar subject formation.",
+  "url": "https://doi.org/10.1080/09555803.2026.2778415",
+  "oa_url": "",
+  "oa": false,
+  "published": "2026-12-17",
+  "added": "2026-12-20",
+  "journal": "Japan Forum",
+  "bereich": "japan",
+  "prioritaet": "hoch",
+  "thema": "Japan",
+  "hinweis": "",
+  "seiten": 26,
+  "sprache": "en",
+  "rez_grund": "",
+  "rezension": false,
+  "buch": "",
+  "buchtitel": "",
+  "kategorie": "Japanische Geschichte",
+  "band": "",
+  "heft": "",
+  "seite": "1",
+  "hervorheben": false,
+  "themen": [],
+  "treffer": [],
+  "quelle": "openalex"
  },
  {
   "id": "10.1080/09555803.2026.2778402",
@@ -833,7 +899,7 @@
   ],
   "abstract": "How is Japan’s military past accommodated in contemporary everyday life beyond familiar binaries of militarism versus pacifism or official versus counter-memory? This article examines Yokosuka, Japan’s historic naval port city, focusing on Sarushima—a former coastal defence island whose military ruins have become a popular tourist destination. Drawing on site visits, guided tours, policy documents, tourism materials, municipal records and local publications, it analyses how multiple actors engage the same military remains through overlapping but distinct interpretive logics. The state’s national heritage designation emphasises Meiji modernisation and technology, while local guides see the site as a resource for peace education. Tourism, meanwhile, reimagines the site as an aesthetic and affective leisure space, where visitors encounter military remains through scenic landscapes and the appeal of picturesque ruins. This article argues that Yokosuka’s military heritage is sustained through the pragmatic alignment of these overlapping yet distinct practices and narratives. Contemporary engagement with Japan’s military past does not take place only within explicit ideological contestation but also through the aesthetic appreciation and everyday consumption of former military landscapes, emerging from contingent alignments between heritage policy, tourism economies, civic memory, and everyday practices.",
   "url": "https://doi.org/10.1080/09555803.2026.2778402",
-  "oa_url": "https://doi.org/10.1080/09555803.2026.2778402",
+  "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/09555803.2026.2778402?needAccess=true",
   "oa": true,
   "published": "2026-12-17",
   "added": "2026-12-18",
@@ -9026,8 +9092,8 @@
   ],
   "abstract": "",
   "url": "https://doi.org/10.1093/ahr/rhag425",
-  "oa_url": "",
-  "oa": false,
+  "oa_url": "https://discovery.ucl.ac.uk/id/eprint/10235148/3/West_The%20Moving%20Word%20Review.pdf",
+  "oa": true,
   "published": "2026-12-01",
   "added": "2026-12-10",
   "journal": "American Historical Review",
@@ -10894,7 +10960,7 @@
  {
   "id": "10.1080/13642529.2026.2758734",
   "doi": "10.1080/13642529.2026.2758734",
-  "title": "Horror vacui: the conundrums of an empty pedestal 1",
+  "title": "Horror vacui: the conundrums of an empty pedestal",
   "authors": [
    "Aurelia Valero Pie",
    "Nora Rabotnikof"
@@ -25863,41 +25929,6 @@
   "hervorheben": false,
   "themen": [
    "Theorie"
-  ],
-  "treffer": [],
-  "quelle": "openalex"
- },
- {
-  "id": "10.1017/s1740022826100540",
-  "doi": "10.1017/s1740022826100540",
-  "title": "Charting the shattered sea: Maritime geopolitics and transnational oceanography in East Asia, 1984–2007",
-  "authors": [
-   "Sungeun Kim"
-  ],
-  "abstract": "Abstract This article examines the challenges of border-crossing science at geopolitical hot spots through the case study of the East Sea (also known as the Sea of Japan). The East Sea is a marginal sea on the north-west Pacific Ocean surrounded by four historically conflicted nations—South Korea, North Korea, Russia, and Japan. Despite vast scientific interest, severe military conflicts have restricted transnational cooperation in this region throughout the late twentieth century. Utilizing personal archives, cruise reports, and interviews with participating scientists, this article examines how an international team of East Asian oceanographers developed material, political, and rhetorical tactics to circumvent and even appropriate complex border problems at the end of the Cold War. The case study suggests that the global history of oceanography should pay further attention to the practical challenges of accessing geopolitically conflicted basins as well as creative strategies that scientists devise to bridge over those troubled waters.",
-  "url": "https://doi.org/10.1017/s1740022826100540",
-  "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/6F8796B21864FC1F8F67333E260927E8/S1740022826100540a.pdf/div-class-title-charting-the-shattered-sea-maritime-geopolitics-and-transnational-oceanography-in-east-asia-1984-2007-div.pdf",
-  "oa": true,
-  "published": "2026-06-19",
-  "added": "2026-10-31",
-  "journal": "Journal of Global History",
-  "bereich": "fach",
-  "prioritaet": "hoch",
-  "thema": "Globalgeschichte",
-  "hinweis": "",
-  "seiten": 22,
-  "sprache": "en",
-  "rez_grund": "",
-  "rezension": false,
-  "buch": "",
-  "buchtitel": "",
-  "kategorie": "Japanische Geschichte",
-  "band": "",
-  "heft": "",
-  "seite": "1",
-  "hervorheben": false,
-  "themen": [
-   "Globalgeschichte"
   ],
   "treffer": [],
   "quelle": "openalex"
