@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-20T09:14+00:00",
+ "stand": "2026-12-21T10:22+00:00",
  "abruf_ab": "2023-01-01",
  "datenstand": 5,
  "neuabrufe": [
@@ -8,24 +8,25 @@
  ],
  "rezensionen_nach_grund": {
   "Titel mit Autor": 24,
-  "keine": 244,
+  "keine": 243,
   "Titelmuster": 6,
   "kurz ohne Abstract": 399,
   "Buch im Katalog": 3
  },
  "posteingang_monate": 6,
- "artikel": 676,
- "backlog": 3339,
- "neu_heute": 2,
+ "artikel": 675,
+ "backlog": 3340,
+ "neu_heute": 0,
  "verworfen": {
   "kein Open Access (kein Uni-Zugang)": 58,
   "kein Artikel (Editorial, Inhaltsverzeichnis o. Ä.)": 15,
-  "Filter 'japan' nicht erfüllt": 193,
+  "Filter 'japan' nicht erfüllt": 191,
   "Filter 'japan_und_geschichte_oder_thema' nicht erfüllt": 58,
   "vor der Edo-Zeit ohne zusätzliches Thema": 1,
   "Sprache ru": 1,
   "Sprache es": 3,
-  "Sprache pt": 7
+  "Sprache pt": 7,
+  "Sprache no": 1
  },
  "reihenfolge": [
   "Monumenta Nipponica",
@@ -109,7 +110,7 @@
   "Rethinking History": "12 über OpenAlex",
   "Journal of Digital History": "0 über OpenAlex",
   "Current Research in Digital History": "0 über OpenAlex",
-  "Comparative Studies in Society and History": "5 über OpenAlex",
+  "Comparative Studies in Society and History": "4 über OpenAlex",
   "Geschichte und Gesellschaft": "0 über OpenAlex",
   "Historische Zeitschrift": "75 über OpenAlex",
   "Journal of the Philosophy of History": "6 über OpenAlex",
@@ -118,7 +119,7 @@
   "Global Environment": "0 über OpenAlex",
   "Journal for the History of Environment and Society": "0 über OpenAlex",
   "Environmental Humanities": "16 über OpenAlex",
-  "Society & Animals": "13 über OpenAlex",
+  "Society & Animals": "12 über OpenAlex",
   "Humanimalia": "0 über OpenAlex",
   "Digital Humanities Quarterly": "0 über OpenAlex",
   "Digital Scholarship in the Humanities": "24 über OpenAlex",
@@ -139,7 +140,7 @@
   "Themensuche \"animal history\"": "2 über OpenAlex",
   "Themensuche \"more-than-human\"": "22 über OpenAlex",
   "Themensuche multispecies": "12 über OpenAlex",
-  "Themensuche \"teaching history\" university": "23 über OpenAlex",
+  "Themensuche \"teaching history\" university": "24 über OpenAlex",
   "Themensuche \"history education\" \"higher education\"": "10 über OpenAlex"
  },
  "katalog": {
