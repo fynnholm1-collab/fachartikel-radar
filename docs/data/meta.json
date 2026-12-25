@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-24T10:09+00:00",
+ "stand": "2026-12-25T10:16+00:00",
  "abruf_ab": "2023-01-01",
  "datenstand": 5,
  "neuabrufe": [
@@ -8,27 +8,21 @@
  ],
  "rezensionen_nach_grund": {
   "Titel mit Autor": 24,
-  "keine": 245,
+  "keine": 240,
   "Titelmuster": 6,
-  "kurz ohne Abstract": 399,
-  "Buch im Katalog": 3
+  "kurz ohne Abstract": 387,
+  "Buch im Katalog": 2
  },
  "posteingang_monate": 6,
- "artikel": 677,
- "backlog": 3341,
+ "artikel": 659,
+ "backlog": 3346,
  "neu_heute": 0,
  "verworfen": {
+  "Filter 'japan' nicht erfüllt": 139,
   "kein Open Access (kein Uni-Zugang)": 99,
-  "Filter 'japan' nicht erfüllt": 194,
   "kein Artikel (Editorial, Inhaltsverzeichnis o. Ä.)": 16,
   "Filter 'japan_und_geschichte_oder_thema' nicht erfüllt": 62,
-  "vor der Edo-Zeit ohne zusätzliches Thema": 1,
-  "Sprache fr": 2,
-  "Sprache ru": 1,
-  "Sprache es": 3,
-  "Sprache pt": 7,
-  "Sprache it": 1,
-  "Sprache no": 1
+  "vor der Edo-Zeit ohne zusätzliches Thema": 1
  },
  "reihenfolge": [
   "Monumenta Nipponica",
@@ -121,7 +115,7 @@
   "Global Environment": "0 über OpenAlex",
   "Journal for the History of Environment and Society": "0 über OpenAlex",
   "Environmental Humanities": "16 über OpenAlex",
-  "Society & Animals": "12 über OpenAlex",
+  "Society & Animals": "13 über OpenAlex",
   "Humanimalia": "0 über OpenAlex",
   "Digital Humanities Quarterly": "0 über OpenAlex",
   "Digital Scholarship in the Humanities": "23 über OpenAlex",
@@ -140,10 +134,10 @@
   "East Asian Science, Technology and Society": "5 über OpenAlex",
   "Journal of Korean Studies": "0 über OpenAlex",
   "Themensuche \"animal history\"": "2 über OpenAlex",
-  "Themensuche \"more-than-human\"": "23 über OpenAlex",
-  "Themensuche multispecies": "12 über OpenAlex",
-  "Themensuche \"teaching history\" university": "27 über OpenAlex",
-  "Themensuche \"history education\" \"higher education\"": "10 über OpenAlex"
+  "Themensuche \"more-than-human\"": "Fehler: HTTP 429",
+  "Themensuche multispecies": "Fehler: HTTP 429",
+  "Themensuche \"teaching history\" university": "Fehler: HTTP 429",
+  "Themensuche \"history education\" \"higher education\"": "Fehler: HTTP 429"
  },
  "katalog": {
   "sru_url": "https://sru.k10plus.de/opac-de-627",
